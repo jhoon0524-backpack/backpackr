@@ -268,3 +268,8 @@ WZ-20261127-16 | 2026-11-27 | https://www.wadiz.io/ | 메인 페이지 'Looking 
 WZ-20261127-17 | 2026-11-27 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에서 사라짐: Bag (2026-11-26 목록 2번에 포함. 3번 칸 없음) | 수요 | 관찰
 WZ-20261127-18 | 2026-11-26 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=f3fdab86-f56f-41c5-bc08-392a4d84bc99 | [Android ★4 v26.47.0] 기다리고 기다리던 제품이 이제 나와서 너무 좋아요 | 수요 | 외부
 WZ-20261127-19 | 2026-11-26 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=737f2bc1-8400-4d6b-8f40-c37e6f84fa84 | [Android ★5 v26.47.0] 기대감에 한번 구입해 봅니다 | 수요 | 외부
+WZ-20261128-01 | 2026-11-28 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에 나타남: 2 Heater (2026-11-27 목록에 없음) | 수요 | 관찰
+WZ-20261128-02 | 2026-11-28 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에 나타남: 3 Bag (2026-11-27 목록에 없음) | 수요 | 관찰
+WZ-20261128-03 | 2026-11-28 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에서 사라짐: Humidifier (2026-11-27 목록 1번에 포함. 1번 칸 비어 나옴) | 수요 | 관찰
+WZ-20261128-04 | 2026-11-28 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에서 사라짐: Keyboard (2026-11-27 목록 2번에 포함) | 수요 | 관찰
+WZ-20261128-05 | 2026-11-27 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=c3d9337b-ea1e-43a5-9f71-fb3dfef73fe6 | [Android ★1 v26.48.0] 가입만 되 있고 사용안하는 사람인데 문의 올리는 곳이 없어요1:1문의 하는곳도 계시판도 없고 불편해요 환불문의합니다. | 수요 | 외부
