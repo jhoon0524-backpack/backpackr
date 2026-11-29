@@ -273,3 +273,7 @@ WZ-20261128-02 | 2026-11-28 | https://www.wadiz.io/ | 메인 페이지 'Looking 
 WZ-20261128-03 | 2026-11-28 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에서 사라짐: Humidifier (2026-11-27 목록 1번에 포함. 1번 칸 비어 나옴) | 수요 | 관찰
 WZ-20261128-04 | 2026-11-28 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에서 사라짐: Keyboard (2026-11-27 목록 2번에 포함) | 수요 | 관찰
 WZ-20261128-05 | 2026-11-27 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=c3d9337b-ea1e-43a5-9f71-fb3dfef73fe6 | [Android ★1 v26.48.0] 가입만 되 있고 사용안하는 사람인데 문의 올리는 곳이 없어요1:1문의 하는곳도 계시판도 없고 불편해요 환불문의합니다. | 수요 | 외부
+WZ-20261129-01 | 2026-11-28 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=fc24d13d-b747-4a40-96f8-2049dce4bd78 | [Android ★5 v26.48.0] 내년이 칠순을 바라보는 나이 인데도 밖을 나서면 많은 이들이 피부 관리를 어떻게 하냐고 묻는다ㅡ 나는 서슴없이 도요 기초 화장품을 꾸준히 사용 한다고 합니다~♡ | 수요 | 외부
+WZ-20261129-02 | 2026-11-28 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=12a3f991-9691-4d3c-b8d5-fa2e1682bf09 | [Android ★1 v26.47.0] 압축팩 3만원대짜리 리워드 했는데 2달이 지나도 상품은 오지도 않고 문의해보니 누락 됫다고 했으면 환불을 해줘야지 큰 금액 아니라고 환불도 안해주고 메이커는 연락도 안되고 고객센터도 알아보겟다고 말만하도 뭐하는 짓인지 진짜 짜증나 | 수요 | 외부
+WZ-20261129-03 | 2026-11-29 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에 나타남: 1 Humidifier (2026-11-28 목록에 없음) | 수요 | 관찰
+WZ-20261129-04 | 2026-11-29 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에서 사라짐: Bag (2026-11-28 목록 3번에 포함. 3번 칸 없음) | 수요 | 관찰
