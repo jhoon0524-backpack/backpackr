@@ -179,3 +179,6 @@
 | KS-20261128-01 | 2026-11-26 | 수요 | 외부 | [iOS ★1 v5.38.0] 왜 휴대폰에서 영상을 전체 화면으로 키울 수 없나요? — 왜 앱에서 영상을 세로 화면으로만 보게 하나요? 저는 | [링크](https://apps.apple.com/us/app/id596961532?see-all=reviews) |
 | KS-20261128-02 | 2026-11-26 | 수요 | 외부 | [iOS ★1 v5.38.0] 책임 없는 사기 — 앱에 실질적인 책임을 지지 않는 사기 프로젝트가 너무 많다. 돈을 훔쳐 간다 | [링크](https://apps.apple.com/us/app/id596961532?see-all=reviews) |
 | KS-20261128-03 | 2026-11-27 | 수요 | 외부 | [Android ★5 v3.43.0] 이 앱 정말 좋아요. | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=0c7d38fd-2736-4f0e-976f-8cd970fcdafb) |
+| KS-20261130-01 | 2026-11-30 | 공급 | 공식 | 학생 60명, 제품 10개, 3개월, 그리고 개구리 튀김 하나: 상하이에서 킥스타터 가르치기 (블로그 신규 글, Creator Spotlights) | [링크](https://updates.kickstarter.com/sixty-students-ten-products-three-months-and-one-fried-bullfrog-teaching-kickstarter-in-shanghai/) |
+| KS-20261130-02 | 2026-11-30 | 공급 | 공식 | 나이마 모라의 영화 제작 여정 \| On Belief (유튜브 영상, 2026-11-30 게시) | [링크](https://www.youtube.com/watch?v=8zXFccKVtds) |
+| KS-20261130-03 | 2026-11-29 | 수요 | 외부 | [Android ★5 v3.43.0] 좋은 일을 응원하는 쉬운 방법. | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=18b80fd4-3b9b-41db-ac52-0ae78f0acec5) |

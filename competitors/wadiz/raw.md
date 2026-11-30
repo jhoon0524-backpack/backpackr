@@ -277,3 +277,21 @@ WZ-20261129-01 | 2026-11-28 | https://play.google.com/store/apps/details?id=com.
 WZ-20261129-02 | 2026-11-28 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=12a3f991-9691-4d3c-b8d5-fa2e1682bf09 | [Android ★1 v26.47.0] 압축팩 3만원대짜리 리워드 했는데 2달이 지나도 상품은 오지도 않고 문의해보니 누락 됫다고 했으면 환불을 해줘야지 큰 금액 아니라고 환불도 안해주고 메이커는 연락도 안되고 고객센터도 알아보겟다고 말만하도 뭐하는 짓인지 진짜 짜증나 | 수요 | 외부
 WZ-20261129-03 | 2026-11-29 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에 나타남: 1 Humidifier (2026-11-28 목록에 없음) | 수요 | 관찰
 WZ-20261129-04 | 2026-11-29 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에서 사라짐: Bag (2026-11-28 목록 3번에 포함. 3번 칸 없음) | 수요 | 관찰
+WZ-20261130-01 | 2026-11-29 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=3ab5a202-6bb7-4420-9303-224e6a2e763b | [Android ★4 v26.48.0] 처음 구매해 봅니다. 기대됩니다~~ | 수요 | 외부
+WZ-20261130-02 | 2026-11-30 | https://play.google.com/store/apps/details?id=com.markmount.wadiz | [Android] 버전 26.48.0 → 26.48.1, 업데이트 날짜 2026. 11. 30., 새 기능 문구 없음. 기존 확인 26.48.0 업데이트 2026-11-24 | 공급 | 관찰
+WZ-20261130-03 | 2026-11-30 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에 나타남: 2 Bag (2026-11-29 목록에 없음. 1번 칸 비어 나옴) | 수요 | 관찰
+WZ-20261130-04 | 2026-11-30 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에서 사라짐: Humidifier (2026-11-29 목록 1번에 포함). Heater 2→3번 | 수요 | 관찰
+WZ-20261130-05 | 2026-11-30 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에 나타남: AI Assistant (funding/430427, utm_campaign=261130_all__430427_global quickmenu) (2026-11-29 목록에 없음) | 공급 | 관찰
+WZ-20261130-06 | 2026-11-30 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에 나타남: Saber Watch (funding/432623, utm_campaign=261130_all__432623_global quickmenu) (2026-11-29 목록에 없음) | 공급 | 관찰
+WZ-20261130-07 | 2026-11-30 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에 나타남: Titanium Pan (funding/422200, utm_campaign=261130_all__422200_global quickmenu) (2026-11-29 목록에 없음) | 공급 | 관찰
+WZ-20261130-08 | 2026-11-30 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에 다시 나타남: Wear&Glow (events/691) (2026-11-23~29 목록에 없음) | 공급 | 관찰
+WZ-20261130-09 | 2026-11-30 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에 다시 나타남: NEXT TREND (events/652) (2026-11-23~29 목록에 없음) | 공급 | 관찰
+WZ-20261130-10 | 2026-11-30 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에서 사라짐: BlackBird (2026-11-29 목록에 포함) | 공급 | 관찰
+WZ-20261130-11 | 2026-11-30 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에서 사라짐: LoveDisguise (2026-11-29 목록에 포함) | 공급 | 관찰
+WZ-20261130-12 | 2026-11-30 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에서 사라짐: BOOKMARKS (2026-11-29 목록에 포함) | 공급 | 관찰
+WZ-20261130-13 | 2026-11-30 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에서 사라짐: Fine Sense (2026-11-29 목록에 포함) | 공급 | 관찰
+WZ-20261130-14 | 2026-11-30 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에서 사라짐: Golf Glove (2026-11-29 목록에 포함) | 공급 | 관찰
+WZ-20261130-15 | 2026-11-30 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에서 사라짐: Shearling (2026-11-29 목록에 포함) | 공급 | 관찰
+WZ-20261130-16 | 2026-11-30 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에서 사라짐: Silver Gem (2026-11-29 목록에 포함) | 공급 | 관찰
+WZ-20261130-17 | 2026-11-30 | https://www.wadiz.io/web/maker/makercenter/board/basic/1752 | 메이커센터 공지 1752([40개사] 부산 광안리 팝업과 프로젝트 광고, 수수료 지원을 한번에!)가 공지사항 목록에서 사라짐(공지 페이지 404). 2026-11-29 목록 최고 번호 1752 | 공급 | 관찰
+WZ-20261130-18 | 2026-11-30 | https://job.wadiz.io/ko/recruit | 공고 242889(BX팀 콘텐츠 디자이너 (인턴))가 채용 목록(전체 14건)에서 사라짐(공고 페이지 404). 2026-11-29 목록 15건에 포함. 공고 마감 2026. 11. 23, 00:59 | 조직 | 관찰
