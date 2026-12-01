@@ -182,3 +182,6 @@
 | KS-20261130-01 | 2026-11-30 | 공급 | 공식 | 학생 60명, 제품 10개, 3개월, 그리고 개구리 튀김 하나: 상하이에서 킥스타터 가르치기 (블로그 신규 글, Creator Spotlights) | [링크](https://updates.kickstarter.com/sixty-students-ten-products-three-months-and-one-fried-bullfrog-teaching-kickstarter-in-shanghai/) |
 | KS-20261130-02 | 2026-11-30 | 공급 | 공식 | 나이마 모라의 영화 제작 여정 \| On Belief (유튜브 영상, 2026-11-30 게시) | [링크](https://www.youtube.com/watch?v=8zXFccKVtds) |
 | KS-20261130-03 | 2026-11-29 | 수요 | 외부 | [Android ★5 v3.43.0] 좋은 일을 응원하는 쉬운 방법. | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=18b80fd4-3b9b-41db-ac52-0ae78f0acec5) |
+| KS-20261201-01 | 2026-11-30 | 수요 | 외부 | [Android ★1] 하지 마세요. 좋은 아이디어처럼 보이지만, 그건 그들이 당신 돈을 가져가고, 제품을 배송하지 않고, 안됐다고 말하기 전까지예요. 왜냐하면 당신이 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=278fcf5e-dba9-4c19-b9ef-a696b2e7a89d) |
+| KS-20261201-02 | 2026-11-30 | 수요 | 외부 | [Android ★5 v3.43.0] 아주 잘 돌아가고, 대부분의 경우 물건이 집으로 도착해요! | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=8b3fc49f-51a8-4d79-8fdf-aab80a171bcc) |
+| KS-20261201-03 | 2026-11-30 | 수요 | 외부 | [Android ★5 v3.43.0] 완전 좋아요 😎 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=51cbf152-9db1-4005-8286-2cd102110732) |
