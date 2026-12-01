@@ -295,3 +295,14 @@ WZ-20261130-15 | 2026-11-30 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴
 WZ-20261130-16 | 2026-11-30 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에서 사라짐: Silver Gem (2026-11-29 목록에 포함) | 공급 | 관찰
 WZ-20261130-17 | 2026-11-30 | https://www.wadiz.io/web/maker/makercenter/board/basic/1752 | 메이커센터 공지 1752([40개사] 부산 광안리 팝업과 프로젝트 광고, 수수료 지원을 한번에!)가 공지사항 목록에서 사라짐(공지 페이지 404). 2026-11-29 목록 최고 번호 1752 | 공급 | 관찰
 WZ-20261130-18 | 2026-11-30 | https://job.wadiz.io/ko/recruit | 공고 242889(BX팀 콘텐츠 디자이너 (인턴))가 채용 목록(전체 14건)에서 사라짐(공고 페이지 404). 2026-11-29 목록 15건에 포함. 공고 마감 2026. 11. 23, 00:59 | 조직 | 관찰
+WZ-20261201-01 | 2026-12-01 | https://apps.apple.com/kr/app/id1107828621 | [iOS 릴리즈노트 26.49.0] 사용성 개선 및 안정화를 위해 업데이트 했습니다. (currentVersionReleaseDate 2026-12-01T09:47:25Z). 기존 확인 26.48.0 | 공급 | 공식
+WZ-20261201-02 | 2026-12-01 | https://play.google.com/store/apps/details?id=com.markmount.wadiz | [Android] 버전 26.48.1, 업데이트 날짜 2026. 12. 1., 릴리즈노트 필드 없음. 기존 확인 26.48.1 업데이트 2026-11-30 | 공급 | 관찰
+WZ-20261201-03 | 2026-11-29 | https://apps.apple.com/kr/app/id1107828621?see-all=reviews | [iOS ★1 v26.48.0] 리뷰 조작은 돈만 있으면 어렵지 않습니다. 여기가 그런 곳이 아닐까 싶네요. — 한국에서 이름 알려진 서비스들 중에 제 생에 최악의 앱입니다. 처참한 앱 수준과 UX를 자랑하는데… | 수요 | 외부
+WZ-20261201-04 | 2026-11-29 | https://apps.apple.com/kr/app/id1107828621?see-all=reviews | [iOS ★1 v26.48.0] 모바일 웹으로 로그인도 못하게 만들어서 깝니다 — 앱 깔게 만드는 방법도 가지가지네요 | 수요 | 외부
+WZ-20261201-05 | 2026-12-01 | https://www.wadiz.io/web/maker/makercenter/menu/20 | 기획전·혜택 board/event/387([광고 프로모션] 부스터 쿠폰 발급 메이커 한정🎫 메인 콘텐츠 반값 할인 2026.10.26 ~ 2026.11.30)이 목록(전체 15건)에서 사라짐(상세 페이지는 200). 2026-11-30 목록 15건에 포함 | 공급 | 관찰
+WZ-20261201-06 | 2026-12-01 | https://www.wadiz.io/web/maker/makercenter/board/event/15 | 기획전·혜택 board/event/15([이벤트] 프리오더(예약판매) 메이커 모집 2023.01.26 ~ 2023.03.15, 종료)가 목록(전체 15건)에 다시 나타남. 2026-11-18~30 목록에 없음 | 공급 | 관찰
+WZ-20261201-07 | 2026-12-01 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에 나타남: 3 Keyboard (2026-11-30 목록에 없음. 1번 칸 비어 나옴) | 수요 | 관찰
+WZ-20261201-08 | 2026-12-01 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에서 사라짐: Bag (2026-11-30 목록 2번에 포함). Heater 3→2번 | 수요 | 관찰
+WZ-20261201-09 | 2026-12-01 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에 나타남: Wadiz Awards (web/wevent/722, utm_campaign=261201_all___quickmenu) (2026-11-30 목록에 없음) | 공급 | 관찰
+WZ-20261201-10 | 2026-12-01 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에 나타남: Gift Week (web/wevent/720, utm_campaign=261201_all___quickmenu) (2026-11-30 목록에 없음) | 공급 | 관찰
+WZ-20261201-11 | 2026-12-01 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 목록에서 사라짐: Coupon (2026-11-30 고정 메뉴 Wadiz Story, Benefits, Coupon, EndingSoon, MakerGuide에 포함) | 공급 | 관찰
