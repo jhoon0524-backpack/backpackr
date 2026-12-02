@@ -93,3 +93,14 @@
 | GF-20261201-39 | 2026-11-30 | 공급 | 공식 | 그래서 올해 '피어 멘토'를 시작했다 — 조언과 멘토링 워크숍을 해 주는 인디 경력자들이다 | [링크](https://gamefound.com/en/blog/post/rpg-party-2026-summary) |
 | GF-20261201-40 | 2026-11-30 | 공급 | 공식 | 이 링크로 등록하고 2027년 6월 30일까지 게임파운드에서 첫 TTRPG 캠페인을 열면 특별 혜택을 받는다. | [링크](https://gamefound.com/en/blog/post/rpg-party-2026-summary) |
 | GF-20261201-41 | 2026-11-30 | 수요 | 외부 | [안드로이드 ★1 v1.93.1] 게임파운드는 사기성 프로젝트에 당한 고객을 구제하는 일을 전혀 하지 않는다. | [링크](https://play.google.com/store/apps/details?id=com.gamefound.app&reviewId=546666d5-5dc9-4efc-b6d5-499a99b13452) |
+| GF-20261202-01 | 2026-12-02 | 수요 | 공식 | 새 서비스 '게임파운드 플레이(Gamefound Play)'를 소개한다. 보드게임을 웹 브라우저에서 할 수 있게 해 주는 서비스다. | [링크](https://gamefound.com/en/blog/post/gamefound-play-here-to-slay-dungeons) |
+| GF-20261202-02 | 2026-12-02 | 수요 | 공식 | 게임파운드 플레이에서는 보드게임을 온라인으로 할 수 있고, 아직 크라우드펀딩 중인 게임도 포함된다 | [링크](https://gamefound.com/en/blog/post/gamefound-play-here-to-slay-dungeons) |
+| GF-20261202-03 | 2026-12-02 | 수요 | 공식 | 컴퓨터나 모바일 기기에서 할 수 있고, 따로 설치할 프로그램이 없다 — 브라우저만 있으면 된다. | [링크](https://gamefound.com/en/blog/post/gamefound-play-here-to-slay-dungeons) |
+| GF-20261202-04 | 2026-12-02 | 수요 | 공식 | 한 기기를 번갈아 쓰는 핫시트 모드로 함께 하거나, 링크를 공유해 온라인으로 함께 할 수 있다. | [링크](https://gamefound.com/en/blog/post/gamefound-play-here-to-slay-dungeons) |
+| GF-20261202-05 | 2026-12-02 | 수요 | 공식 | 플레이는 무료이고, 계정을 만들 필요도 없다. | [링크](https://gamefound.com/en/blog/post/gamefound-play-here-to-slay-dungeons) |
+| GF-20261202-06 | 2026-12-02 | 공급 | 공식 | 첫 게임은 'Here to Slay DUNGEONS'다. | [링크](https://gamefound.com/en/blog/post/gamefound-play-here-to-slay-dungeons) |
+| GF-20261202-07 | 2026-12-02 | 수요 | 공식 | 더 많은 사람에게 공개하는 첫 게임이라 아직 다듬어야 할 부분이 있을 수 있으니 양해를 부탁한다. | [링크](https://gamefound.com/en/blog/post/gamefound-play-here-to-slay-dungeons) |
+| GF-20261202-08 | 2026-12-02 | 공급 | 공식 | 더 많은 게임을 이미 준비하고 있고, 공개할 깜짝 소식도 많다. | [링크](https://gamefound.com/en/blog/post/gamefound-play-here-to-slay-dungeons) |
+| GF-20261202-09 | 2026-12-02 | 공급 | 공식 | 창작자이고 자신의 게임을 게임파운드 플레이에 올리고 싶다면 연락해 달라 | [링크](https://gamefound.com/en/blog/post/gamefound-play-here-to-slay-dungeons) |
+| GF-20261202-10 | 2026-12-02 | 수요 | 관찰 | 메인 페이지 배너가 바뀜: "게임파운드 플레이를 소개합니다 — 보드게임을 브라우저에서 할 수 있게 해 주는 새 서비스. 지금 플레이" (2026-12-01에는 "RPG 파티 2026 결산" 배너였음) | [링크](https://gamefound.com/en) |
+| GF-20261202-11 | 2026-12-02 | 공급 | 관찰 | '텍스트 편집기 사용법' 도움말 문서 수정됨 (2026-12-02T10:48:03Z, 문서 표기 2026년 12월 2일 최종 수정). 무엇이 바뀌었는지는 본문에 없음 | [링크](https://help.gamefound.com/article/745-how-to-use-text-editor) |
