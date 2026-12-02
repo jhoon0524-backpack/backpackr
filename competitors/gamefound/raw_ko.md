@@ -52,3 +52,44 @@
 | GF-20261125-02 | 2026-11-25 | 공급 | 관찰 | '주문 배송 단계 변경' 도움말 문서 수정됨 (2026-11-25T10:42:39Z, 문서 표기 2026년 11월 25일 최종 수정). 무엇이 바뀌었는지는 본문에 없음 | [링크](https://help.gamefound.com/article/89-changing-pledge-stage) |
 | GF-20261125-03 | 2026-11-25 | 수요 | 관찰 | '내 후원(pledge)은 어디서 볼 수 있나요?' 도움말 문서 수정됨 (2026-11-25T10:36:23Z, 문서 표기 2026년 11월 25일 최종 수정). 무엇이 바뀌었는지는 본문에 없음 | [링크](https://help.gamefound.com/article/51-your-pledge) |
 | GF-20261126-01 | 2026-11-26 | 공급 | 관찰 | '주문 배송 단계 변경' 도움말 문서 다시 수정됨 (2026-11-26T13:03:57Z, 문서 표기 2026년 11월 26일 최종 수정). 무엇이 바뀌었는지는 본문에 없음 | [링크](https://help.gamefound.com/article/89-changing-pledge-stage) |
+| GF-20261201-01 | 2026-09-30 | 공급 | 공식 | 새 텍스트 편집기: 아직 공개하지 않은 프로젝트와 새로 만든 프로젝트에서 바로 쓸 수 있다. 이미 공개된 프로젝트는 요청하면 바꿀 수 있다. | [링크](https://gamefound.com/en/blog/post/new-text-editor) |
+| GF-20261201-02 | 2026-09-30 | 공급 | 공식 | 소통 → 댓글 관리 메뉴에 새 기능인 '모든 댓글 내보내기' 버튼을 추가했다 | [링크](https://gamefound.com/en/blog/post/new-text-editor) |
+| GF-20261201-03 | 2026-10-02 | 수요 | 공식 | 게임파운드 어워드 2026: 투표는 10월 2일부터 10월 9일(중부유럽 서머타임 기준 하루 끝)까지. 한 표 한 표가 중요하다! 시상은 올해 에센 슈필(Essen SPIEL)에서 한다. | [링크](https://gamefound.com/en/blog/post/special-gamefound-awards-2026---choose-the-best-projects-of-the-year) |
+| GF-20261201-04 | 2026-10-13 | 수요 | 공식 | 블로그 글을 채널별로 나누기로 했다. 전에 쓰던 태그 형태로 이미 보셨을 수도 있다 | [링크](https://gamefound.com/en/blog/post/extended-search-bar) |
+| GF-20261201-05 | 2026-10-13 | 수요 | 공식 | 검색창에 최근 본 프로젝트 바로가기와, 인기 카테고리·태그로 둘러보는 기능을 추가했다. | [링크](https://gamefound.com/en/blog/post/extended-search-bar) |
+| GF-20261201-06 | 2026-10-13 | 수요 | 공식 | 검색 결과를 상위 5개까지만 보는 대신 스크롤해서 더 볼 수 있다. | [링크](https://gamefound.com/en/blog/post/extended-search-bar) |
+| GF-20261201-07 | 2026-10-13 | 공급 | 공식 | 덴마크·노르웨이에 있는 창작자가 덴마크 크로네(DKK)·노르웨이 크로네(NOK)로 프로젝트를 열 수 있도록 지원을 시작한다 | [링크](https://gamefound.com/en/blog/post/extended-search-bar) |
+| GF-20261201-08 | 2026-10-19 | 공급 | 공식 | 10월 피스트(October Feast) 2026에 함께해 주셔서 감사하다! | [링크](https://gamefound.com/en/blog/post/october-feast-2026---starts-october-21st) |
+| GF-20261201-09 | 2026-10-20 | 공급 | 공식 | 그 추천들을 전용 페이지인 '파트너 네트워크(Partner Network)'에서 소개하게 되어 기쁘다! | [링크](https://gamefound.com/en/blog/post/partner-network) |
+| GF-20261201-10 | 2026-10-20 | 공급 | 공식 | 광고비를 받고 올린 자리가 아니다. 크라우드펀딩을 잘 알고, 이전에 게임파운드 창작자들과 일해 본 회사들이다. | [링크](https://gamefound.com/en/blog/post/partner-network) |
+| GF-20261201-11 | 2026-10-22 | 수요 | 공식 | 게임파운드 후원자가 200만 명을 넘었다! | [링크](https://gamefound.com/en/blog/post/2000000-backers-on-gamefound) |
+| GF-20261201-12 | 2026-10-22 | 수요 | 공식 | 축하용 색종이(컨페티) 효과를 추가했다! | [링크](https://gamefound.com/en/blog/post/2000000-backers-on-gamefound) |
+| GF-20261201-13 | 2026-11-03 | 공급 | 공식 | 한 달여 전에 디지털 파일 전달 기능의 첫 버전을 내놓았다. | [링크](https://gamefound.com/en/blog/post/digital-files-currency-selector) |
+| GF-20261201-14 | 2026-11-03 | 공급 | 공식 | 가장 중요한 변화는 프로젝트 설정에 '디지털 상품' 탭이 생긴 것이다. | [링크](https://gamefound.com/en/blog/post/digital-files-currency-selector) |
+| GF-20261201-15 | 2026-11-03 | 공급 | 공식 | 결제 완료 후 파일을 자동으로 전달할지 고를 수 있다 | [링크](https://gamefound.com/en/blog/post/digital-files-currency-selector) |
+| GF-20261201-16 | 2026-11-03 | 정책 | 공식 | 스트레치 페이(분할 결제)를 쓰는 후원자는 분할 납부를 모두 끝낸 뒤에야 파일을 받을 수 있다. | [링크](https://gamefound.com/en/blog/post/digital-files-currency-selector) |
+| GF-20261201-17 | 2026-11-03 | 공급 | 공식 | 기존 주문을 디지털 콘텐츠 포함 여부와 전달 상태로 걸러 볼 수 있다. | [링크](https://gamefound.com/en/blog/post/digital-files-currency-selector) |
+| GF-20261201-18 | 2026-11-03 | 공급 | 공식 | 이제 대시보드에서 프로젝트의 디지털 콘텐츠 상태를 볼 수 있다. | [링크](https://gamefound.com/en/blog/post/digital-files-currency-selector) |
+| GF-20261201-19 | 2026-11-03 | 수요 | 공식 | 사이트 전체에 적용되는 통화 선택 기능을 도입해, 사용자가 원하는 통화로 플랫폼 전체를 둘러볼 수 있다! | [링크](https://gamefound.com/en/blog/post/digital-files-currency-selector) |
+| GF-20261201-20 | 2026-11-13 | 수요 | 공식 | 후원 요약(Pledge Summary)이 이제 업데이트(소식) 글에도 보여서, 페이지를 떠나지 않고 후원 내용을 고치기 쉬워졌다. | [링크](https://gamefound.com/en/blog/post/new-editor-functions) |
+| GF-20261201-21 | 2026-11-13 | 공급 | 공식 | 이제 업데이트(소식) 글 안에 상품을 바로 넣을 수 있다. | [링크](https://gamefound.com/en/blog/post/new-editor-functions) |
+| GF-20261201-22 | 2026-11-13 | 공급 | 공식 | 이제 상품이나 세트별로 스트레치 페이(분할 결제)를 끌 수 있다 | [링크](https://gamefound.com/en/blog/post/new-editor-functions) |
+| GF-20261201-23 | 2026-11-13 | 공급 | 공식 | 이 기능은 모든 익스프레스 크라우드펀딩 캠페인에 켜져 있고, 일반 크라우드펀딩 캠페인도 요청하면 쓸 수 있다. | [링크](https://gamefound.com/en/blog/post/new-editor-functions) |
+| GF-20261201-24 | 2026-11-13 | 공급 | 공식 | 이제 주문 설정에서 '응원하기(Show your support)' 영역 전체를 끌 수 있다 | [링크](https://gamefound.com/en/blog/post/new-editor-functions) |
+| GF-20261201-25 | 2026-11-13 | 공급 | 공식 | 이제 창작자 → 설정 → 소통 채널에서 디스코드와 블루스카이 링크를 추가할 수 있다. | [링크](https://gamefound.com/en/blog/post/new-editor-functions) |
+| GF-20261201-26 | 2026-11-24 | 공급 | 공식 | '배송 시작' 배지 — 캠페인 주문의 10% 넘게가 일부 발송·발송·완료 상태가 되면 자동으로 켜진다. | [링크](https://gamefound.com/en/blog/post/marking-projects-as-delivered) |
+| GF-20261201-27 | 2026-11-24 | 공급 | 공식 | '배송 완료' 배지 — 캠페인 주문의 90% 넘게가 발송·완료 상태일 때 켤 수 있다. | [링크](https://gamefound.com/en/blog/post/marking-projects-as-delivered) |
+| GF-20261201-28 | 2026-11-24 | 정책 | 공식 | 프로젝트를 '배송 완료'로 표시하면 창작자가 직접 되돌릴 수 없다. | [링크](https://gamefound.com/en/blog/post/marking-projects-as-delivered) |
+| GF-20261201-29 | 2026-11-24 | 공급 | 공식 | 앞으로 창작자별 프로젝트 요약을 도입할 계획이다 | [링크](https://gamefound.com/en/blog/post/marking-projects-as-delivered) |
+| GF-20261201-30 | 2026-11-24 | 수요 | 공식 | 후원자 센터에서 결제된 모든 후원의 메뉴에 '배송 완료로 표시' 옵션과 새 필터가 생겼다. | [링크](https://gamefound.com/en/blog/post/marking-projects-as-delivered) |
+| GF-20261201-31 | 2026-11-24 | 수요 | 공식 | 프로젝트가 '배송 완료'로 표시되면, 해당 주문이 있는 후원자에게 받았는지 묻는 배너가 뜬다. | [링크](https://gamefound.com/en/blog/post/marking-projects-as-delivered) |
+| GF-20261201-32 | 2026-11-24 | 정책 | 공식 | 게임파운드도 후원자 응답을 살펴보고, 맞지 않는 부분이 보이면 상황을 확인한다. | [링크](https://gamefound.com/en/blog/post/marking-projects-as-delivered) |
+| GF-20261201-33 | 2026-11-24 | 공급 | 공식 | 이제 상품 카테고리를 추가로 만들어 상품을 더 잘 정리할 수 있다 | [링크](https://gamefound.com/en/blog/post/marking-projects-as-delivered) |
+| GF-20261201-34 | 2026-11-24 | 공급 | 공식 | 아직 발표·공개하지 않은 프로젝트가 잘 맞을 것 같다면 지금 신청하라! | [링크](https://gamefound.com/en/blog/post/marking-projects-as-delivered) |
+| GF-20261201-35 | 2026-11-30 | 공급 | 공식 | 올해 RPG 파티에 19개 프로젝트가 참여했다. 모두 합쳐 344,000유로 넘게 모았다. | [링크](https://gamefound.com/en/blog/post/rpg-party-2026-summary) |
+| GF-20261201-36 | 2026-11-30 | 공급 | 공식 | 펀딩에 성공한 캠페인 17개는 창작자들이 자기 작품을 플레이어와 나누는 데 큰 걸음을 뗀 것이다. | [링크](https://gamefound.com/en/blog/post/rpg-party-2026-summary) |
+| GF-20261201-37 | 2026-11-30 | 공급 | 공식 | Darrington Press, Magpie Games, Modiphius Entertainment, Free League Publishing와 협력했다 | [링크](https://gamefound.com/en/blog/post/rpg-party-2026-summary) |
+| GF-20261201-38 | 2026-11-30 | 공급 | 공식 | 올해는 교육 프로그램도 늘려 워크숍이 26개이고 더 늘어나는 중이다 | [링크](https://gamefound.com/en/blog/post/rpg-party-2026-summary) |
+| GF-20261201-39 | 2026-11-30 | 공급 | 공식 | 그래서 올해 '피어 멘토'를 시작했다 — 조언과 멘토링 워크숍을 해 주는 인디 경력자들이다 | [링크](https://gamefound.com/en/blog/post/rpg-party-2026-summary) |
+| GF-20261201-40 | 2026-11-30 | 공급 | 공식 | 이 링크로 등록하고 2027년 6월 30일까지 게임파운드에서 첫 TTRPG 캠페인을 열면 특별 혜택을 받는다. | [링크](https://gamefound.com/en/blog/post/rpg-party-2026-summary) |
+| GF-20261201-41 | 2026-11-30 | 수요 | 외부 | [안드로이드 ★1 v1.93.1] 게임파운드는 사기성 프로젝트에 당한 고객을 구제하는 일을 전혀 하지 않는다. | [링크](https://play.google.com/store/apps/details?id=com.gamefound.app&reviewId=546666d5-5dc9-4efc-b6d5-499a99b13452) |
