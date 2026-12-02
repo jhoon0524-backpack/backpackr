@@ -102,3 +102,39 @@ MK-20261201-17 | 2026-11-30 | https://www.makuake.co.jp/news/archives/404 | 今�
 MK-20261201-18 | 2026-12-01 | https://apps.apple.com/jp/app/id1274816320 | 앱스토어 버전 4.9.4 (2026-12-01T05:00Z 배포) アップデート: "・軽微な修正をしました。" (기존 확인 4.9.2) | 수요 | 관찰
 MK-20261201-19 | 2026-11-30 | https://play.google.com/store/apps/details?id=com.ca_crowdfunding.makuake_android | 구글플레이 com.ca_crowdfunding.makuake_android 스토어 표기 업데이트일 2026/11/30 (기존 확인 2026/11/13). 버전 표기 4.9.2 그대로. 릴리즈노트 미표기 | 수요 | 관찰
 MK-20261201-20 | 2026-12-01 | https://hrmos.co/pages/makuake/jobs/0000030 | 공고 0000030(財務経理全般をお任せしたいです！, 財務経理, コーポレート, 正社員, datePosted 2026-12-01T00:56:35Z)이 채용 목록(전체 7건)에 나타남. 2026-11-30 목록 6건에 없음 | 조직 | 관찰
+MK-20261202-01 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | 「Makuake Award 2026」（以下、本アワード）において、「Makuake Of The Year 2026」のGOLD賞・SILVER賞・BRONZE賞及び各特別賞の受賞者を決定しましたのでお知らせします。 | 수요 | 공식
+MK-20261202-02 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | 本年は、対象期間中に実施された約4,600件のプロジェクト（※1）の中から、生活者（以下、サポーター）からの支持や応援購入総額のほか、 | 공급 | 공식
+MK-20261202-03 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | 12月2日（水）にTRUNK(HOTEL) CAT STREETにて授賞式を開催し、合計25件の「Makuake Of The Year 2026」受賞プロジェクトを表彰、 | 수요 | 공식
+MK-20261202-04 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | タイトルに「AI」を含むプロジェクトの応援購入総額は前年の2倍超となりました（※3）。 | 공급 | 공식
+MK-20261202-05 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | ※3 タイトルに「AI」を含むプロジェクトの応援購入総額を、本アワードの対象期間と前年の対象期間で比較したもの（2026年11月25日時点、当社調べ）。 | 공급 | 공식
+MK-20261202-06 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | 2026年は、スマートAIグラス「Rokid」（約6.37億円）、家庭用プロジェクター「Elfin Flip 4K」（約9.35億円）と、「Makuake」の歴代1位が2度塗り替わりました。 | 공급 | 공식
+MK-20261202-07 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | 応援購入総額が1億円を超えたプロジェクトも、前年の2倍以上に増えています。 | 공급 | 공식
+MK-20261202-08 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | ・Makuake Of The Year 2026 GOLD賞 家庭プロジェクターの完成形。軽さと薄さに4Kの感動を｜Elfin Flip 4K | 공급 | 공식
+MK-20261202-09 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | 応援購入総額は約9.35億円に達し、今年約5年ぶりに更新された「Makuake」の歴代1位を、さらに塗り替えました。 | 공급 | 공식
+MK-20261202-10 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | 本年は家庭用プロジェクターが3件受賞するなど、自宅での映像体験への関心が大きく高まりました。 | 공급 | 공식
+MK-20261202-11 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | ・Makuake Of The Year 2026 SILVER賞 オフライン翻訳＆見て聞くだけで 字幕×音声 解説｜Rokid スマートAIグラス | 공급 | 공식
+MK-20261202-12 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | ・Makuake Of The Year 2026 BRONZE賞 Makuake財布歴代1位※！収納しても最薄を目指す！「il modo Air」 | 공급 | 공식
+MK-20261202-13 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | 応援購入総額は2.26億円を超え、「Makuake」の財布ジャンルで歴代1位を記録しました。 | 공급 | 공식
+MK-20261202-14 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | 本年は財布の受賞が4件にのぼり、「薄さ」を追求するプロダクトへの支持が広がった年でもありました。 | 공급 | 공식
+MK-20261202-15 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | 本アワードでは、「Makuake Supporter賞」「Repeat Growth賞」「Business Impact賞」「Makuake Partner賞」「Makuake Rookie賞」の5つの特別賞を表彰しました。 | 공급 | 공식
+MK-20261202-16 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | ・Makuake Supporter賞 サポーターからの人気投票（※5）に基づき、上位3プロジェクトを表彰しました。 第1位 充電中でも使える。外でもデスクでも頼れる「CIO Handy Fan」 | 수요 | 공식
+MK-20261202-17 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | 第2位 【UHA味覚糖】パキッと0.5秒、ノンカフェ濃縮エナジー補給！スト6限定コラボ | 수요 | 공식
+MK-20261202-18 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | 第3位 いつものお米が、すぐにごちそうになる秘訣。山本電気の家庭用精米機。 | 수요 | 공식
+MK-20261202-19 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | ※5 投票期間：10月30日（金）10:00〜11月6日（金）23:59 | 수요 | 공식
+MK-20261202-20 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | ・Repeat Growth賞 「Makuake」でプロジェクトを複数回実施し、大きな成果を残した実行者を表彰しました。 • 株式会社カズマ | 공급 | 공식
+MK-20261202-21 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | • iFLYTEK JAPAN AI SOLUTIONS株式会社 https://www.makuake.com/project/iflytek_ainote2/ 昨年SILVER賞を受賞したAIスマートノートの後継機「AINOTE 2」でも大きな支持を集めました。 | 공급 | 공식
+MK-20261202-22 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | • RAVO'S合同会社 https://www.makuake.com/project/sattomax/ 「シリーズ史上最薄」に挑む新構造の長財布「SATTO Max」など、SATTOシリーズを継続して展開。 | 공급 | 공식
+MK-20261202-23 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | • 谷村実業株式会社 https://www.makuake.com/project/t-professional7/ ミラブル ウルトラファインバブルとコードレス高圧洗浄機を融合した新商品など、T-Professionalシリーズを継続して展開。 | 공급 | 공식
+MK-20261202-24 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | • 株式会社新陽トレーディング https://www.makuake.com/project/zero_frying_pan2/ 軽くてこげつきにくい鉄フライパンで「Makuake」歴代1位を記録。 | 공급 | 공식
+MK-20261202-25 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | ・Business Impact賞 「Makuake」終了後も継続的にビジネスを拡大し、未来を拓いているプロジェクトを表彰しました。 • 作り置き料理がずっと、ぐっと美味しく。保存と時短調理を極めたステンレス保存容器。（合同会社Frello） | 공급 | 공식
+MK-20261202-26 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | • 毎日のご飯を直火で。5合でも約18分。美味しい白米を炊き上げる炊飯器｜岩谷産業（イワタニアイコレクト株式会社） | 공급 | 공식
+MK-20261202-27 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | • 小岩井乳業が40年以上培った技術の結晶。もっちりクリーミーな「搾るヨーグルト」（小岩井乳業株式会社） | 공급 | 공식
+MK-20261202-28 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | ・Makuake Partner賞 当社との連携を通じて新たな取り組みを行い、未来の発展に大きく貢献したパートナー企業を表彰しました。 • SB C&S株式会社 | 공급 | 공식
+MK-20261202-29 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | • 株式会社ノジマ プレスリリース： https://www.makuake.co.jp/news/archives/367 | 공급 | 공식
+MK-20261202-30 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | • 合同会社ORIGAMI プロジェクト事例： https://www.makuake.com/member/index/1776564/#project | 공급 | 공식
+MK-20261202-31 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | ・Makuake Rookie賞 「Makuake」初掲載の実行者の中から、特に大きな反響と応援を得たプロジェクトを表彰しました。 • NTTドコモ発、防災の新習慣を広めたい！毎日のスマホ充電が『命を守る備え』に（株式会社NTTドコモ） | 공급 | 공식
+MK-20261202-32 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | • 世界の星付きレストランが注目！海藻ベンチャー＜シーベジタブル＞初の常設店OPEN（合同会社シーベジタブル） | 공급 | 공식
+MK-20261202-33 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | • 【寄附型】196年ぶり復活、祇園祭「鷹山」の新たな挑戦。「車輪」新調プロジェクト（公益財団法人鷹山保存会） | 공급 | 공식
+MK-20261202-34 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | • 100年先まで受け継ぐ技術の逸品。世界が待ち望んだ“一生もの”のうまみ鍋が登場。（ヤマコー株式会社） | 공급 | 공식
+MK-20261202-35 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | • 【自衛隊納入実績】過酷環境で証明された“一度きりで終わらない”撥水スプレー（合同会社uchiko） | 공급 | 공식
+MK-20261202-36 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | 当社は今後も、実行者、サポーター、パートナーをはじめ様々な人々をつなぎ、企画からデビュー、その先の事業成長まで挑戦者に伴走しながら、 | 공급 | 공식

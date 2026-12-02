@@ -103,3 +103,39 @@
 | MK-20261201-18 | 2026-12-01 | 수요 | 관찰 | 앱스토어 버전 4.9.4 (2026-12-01T05:00Z 배포) 업데이트 내용: "・작은 수정을 했습니다." (기존 확인 4.9.2) | [링크](https://apps.apple.com/jp/app/id1274816320) |
 | MK-20261201-19 | 2026-11-30 | 수요 | 관찰 | 구글플레이 com.ca_crowdfunding.makuake_android 스토어 표기 업데이트일 2026/11/30 (기존 확인 2026/11/13). 버전 표기 4.9.2 그대로. 업데이트 설명 없음 | [링크](https://play.google.com/store/apps/details?id=com.ca_crowdfunding.makuake_android) |
 | MK-20261201-20 | 2026-12-01 | 조직 | 관찰 | 공고 0000030(재무·회계 전반을 맡기고 싶습니다!, 재무회계, 코퍼레이트, 정규직, 게시일 2026-12-01T00:56:35Z)이 채용 목록(전체 7건)에 나타남. 2026-11-30 목록 6건에는 없었음 | [링크](https://hrmos.co/pages/makuake/jobs/0000030) |
+| MK-20261202-01 | 2026-12-02 | 수요 | 공식 | 'Makuake Award 2026'(이하 본 어워드)에서 'Makuake Of The Year 2026'의 GOLD상·SILVER상·BRONZE상 및 각 특별상 수상자를 결정했음을 알려드립니다. | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-02 | 2026-12-02 | 공급 | 공식 | 올해는 대상 기간 중 진행된 약 4,600건의 프로젝트(※1) 가운데 생활자(이하 서포터)의 지지와 응원구매 총액 외에, | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-03 | 2026-12-02 | 수요 | 공식 | 12월 2일(수) TRUNK(HOTEL) CAT STREET에서 시상식을 열어, 총 25건의 'Makuake Of The Year 2026' 수상 프로젝트를 표창, | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-04 | 2026-12-02 | 공급 | 공식 | 제목에 'AI'가 들어간 프로젝트의 응원구매 총액은 전년의 2배를 넘었습니다(※3). | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-05 | 2026-12-02 | 공급 | 공식 | ※3 제목에 'AI'가 들어간 프로젝트의 응원구매 총액을 본 어워드의 대상 기간과 전년 대상 기간으로 비교한 것(2026년 11월 25일 시점, 당사 조사). | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-06 | 2026-12-02 | 공급 | 공식 | 2026년에는 스마트 AI 글라스 'Rokid'(약 6.37억 엔), 가정용 프로젝터 'Elfin Flip 4K'(약 9.35억 엔)로 'Makuake'의 역대 1위가 2번 바뀌었습니다. | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-07 | 2026-12-02 | 공급 | 공식 | 응원구매 총액이 1억 엔을 넘은 프로젝트도 전년의 2배 이상으로 늘었습니다. | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-08 | 2026-12-02 | 공급 | 공식 | ・Makuake Of The Year 2026 GOLD상: 가정용 프로젝터의 완성형. 가벼움과 얇음에 4K의 감동을｜Elfin Flip 4K | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-09 | 2026-12-02 | 공급 | 공식 | 응원구매 총액은 약 9.35억 엔에 이르러, 올해 약 5년 만에 경신된 'Makuake' 역대 1위를 다시 한 번 바꿨습니다. | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-10 | 2026-12-02 | 공급 | 공식 | 올해는 가정용 프로젝터가 3건 수상하는 등, 집에서 영상을 즐기는 체험에 대한 관심이 크게 높아졌습니다. | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-11 | 2026-12-02 | 공급 | 공식 | ・Makuake Of The Year 2026 SILVER상: 오프라인 번역 & 보고 듣기만 하면 자막×음성 해설｜Rokid 스마트 AI 글라스 | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-12 | 2026-12-02 | 공급 | 공식 | ・Makuake Of The Year 2026 BRONZE상: Makuake 지갑 역대 1위※! 수납해도 가장 얇은 것을 목표로! 'il modo Air' | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-13 | 2026-12-02 | 공급 | 공식 | 응원구매 총액은 2.26억 엔을 넘어, 'Makuake' 지갑 장르에서 역대 1위를 기록했습니다. | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-14 | 2026-12-02 | 공급 | 공식 | 올해는 지갑 수상이 4건에 달해, '얇음'을 추구하는 제품에 대한 지지가 넓어진 해이기도 했습니다. | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-15 | 2026-12-02 | 공급 | 공식 | 본 어워드에서는 'Makuake Supporter상', 'Repeat Growth상', 'Business Impact상', 'Makuake Partner상', 'Makuake Rookie상'의 5개 특별상을 표창했습니다. | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-16 | 2026-12-02 | 수요 | 공식 | ・Makuake Supporter상: 서포터 인기투표(※5)를 바탕으로 상위 3개 프로젝트를 표창했습니다. 제1위 충전 중에도 쓸 수 있다. 밖에서도 책상에서도 믿을 수 있는 'CIO Handy Fan' | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-17 | 2026-12-02 | 수요 | 공식 | (Makuake Supporter상) 제2위 【UHA 미카쿠토】 톡 하고 0.5초, 무카페인 농축 에너지 보충! 스트6 한정 콜라보 | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-18 | 2026-12-02 | 수요 | 공식 | (Makuake Supporter상) 제3위 평소 먹는 쌀이 바로 훌륭한 한 끼가 되는 비결. 야마모토전기의 가정용 정미기. | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-19 | 2026-12-02 | 수요 | 공식 | ※5 투표 기간: 10월 30일(금) 10:00~11월 6일(금) 23:59 | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-20 | 2026-12-02 | 공급 | 공식 | ・Repeat Growth상: 'Makuake'에서 프로젝트를 여러 번 진행해 큰 성과를 남긴 실행자를 표창했습니다. • 주식회사 카즈마 | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-21 | 2026-12-02 | 공급 | 공식 | (Repeat Growth상) • iFLYTEK JAPAN AI SOLUTIONS 주식회사: 작년 SILVER상을 받은 AI 스마트 노트의 후속 기종 'AINOTE 2'로도 큰 지지를 모았습니다. | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-22 | 2026-12-02 | 공급 | 공식 | (Repeat Growth상) • RAVO'S 합동회사: '시리즈 사상 가장 얇음'에 도전하는 새 구조의 장지갑 'SATTO Max' 등 SATTO 시리즈를 계속 전개. | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-23 | 2026-12-02 | 공급 | 공식 | (Repeat Growth상) • 다니무라실업 주식회사: 미라블 울트라파인버블과 무선 고압세척기를 결합한 신상품 등 T-Professional 시리즈를 계속 전개. | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-24 | 2026-12-02 | 공급 | 공식 | (Repeat Growth상) • 주식회사 신요트레이딩: 가볍고 잘 눌어붙지 않는 철 프라이팬으로 'Makuake' 역대 1위를 기록. | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-25 | 2026-12-02 | 공급 | 공식 | ・Business Impact상: 'Makuake' 종료 후에도 계속해서 사업을 넓히며 미래를 열고 있는 프로젝트를 표창했습니다. • 미리 만들어 둔 요리가 계속, 훨씬 맛있게. 보관과 시간 단축 조리를 끝까지 추구한 스테인리스 보관용기.(합동회사 Frello) | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-26 | 2026-12-02 | 공급 | 공식 | (Business Impact상) • 매일의 밥을 직화로. 5홉이어도 약 18분. 맛있는 흰쌀밥을 지어내는 밥솥｜이와타니산업(이와타니 아이컬렉트 주식회사) | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-27 | 2026-12-02 | 공급 | 공식 | (Business Impact상) • 고이와이유업이 40년 이상 쌓아 온 기술의 결정체. 쫀득하고 크리미한 '짜 먹는 요구르트'(고이와이유업 주식회사) | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-28 | 2026-12-02 | 공급 | 공식 | ・Makuake Partner상: 당사와의 연계를 통해 새로운 시도를 하고 미래 발전에 크게 기여한 파트너 기업을 표창했습니다. • SB C&S 주식회사 | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-29 | 2026-12-02 | 공급 | 공식 | (Makuake Partner상) • 주식회사 노지마 보도자료: https://www.makuake.co.jp/news/archives/367 | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-30 | 2026-12-02 | 공급 | 공식 | (Makuake Partner상) • 합동회사 ORIGAMI 프로젝트 사례: https://www.makuake.com/member/index/1776564/#project | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-31 | 2026-12-02 | 공급 | 공식 | ・Makuake Rookie상: 'Makuake'에 처음 게재한 실행자 가운데 특히 큰 반향과 응원을 얻은 프로젝트를 표창했습니다. • NTT도코모가 시작한, 방재의 새 습관을 널리 알리고 싶다! 매일의 스마트폰 충전이 '생명을 지키는 대비'로(주식회사 NTT도코모) | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-32 | 2026-12-02 | 공급 | 공식 | (Makuake Rookie상) • 세계의 별 받은 레스토랑이 눈여겨본다! 해조류 벤처 <시베지터블> 첫 상설 매장 OPEN(합동회사 시베지터블) | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-33 | 2026-12-02 | 공급 | 공식 | (Makuake Rookie상) • 【기부형】 196년 만에 부활, 기온마쓰리 '다카야마'의 새로운 도전. '수레바퀴' 새로 맞추기 프로젝트(공익재단법인 다카야마보존회) | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-34 | 2026-12-02 | 공급 | 공식 | (Makuake Rookie상) • 100년 뒤까지 물려줄 기술의 명품. 세계가 기다려 온 '평생 쓰는' 감칠맛 냄비가 등장.(야마코 주식회사) | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-35 | 2026-12-02 | 공급 | 공식 | (Makuake Rookie상) • 【자위대 납품 실적】 가혹한 환경에서 증명된 '한 번으로 끝나지 않는' 발수 스프레이(합동회사 uchiko) | [링크](https://www.makuake.co.jp/news/archives/405) |
+| MK-20261202-36 | 2026-12-02 | 공급 | 공식 | 당사는 앞으로도 실행자, 서포터, 파트너를 비롯한 다양한 사람들을 연결하고, 기획부터 데뷔, 그 이후의 사업 성장까지 도전자와 함께하면서, | [링크](https://www.makuake.co.jp/news/archives/405) |
