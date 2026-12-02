@@ -185,3 +185,6 @@
 | KS-20261201-01 | 2026-11-30 | 수요 | 외부 | [Android ★1] 하지 마세요. 좋은 아이디어처럼 보이지만, 그건 그들이 당신 돈을 가져가고, 제품을 배송하지 않고, 안됐다고 말하기 전까지예요. 왜냐하면 당신이 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=278fcf5e-dba9-4c19-b9ef-a696b2e7a89d) |
 | KS-20261201-02 | 2026-11-30 | 수요 | 외부 | [Android ★5 v3.43.0] 아주 잘 돌아가고, 대부분의 경우 물건이 집으로 도착해요! | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=8b3fc49f-51a8-4d79-8fdf-aab80a171bcc) |
 | KS-20261201-03 | 2026-11-30 | 수요 | 외부 | [Android ★5 v3.43.0] 완전 좋아요 😎 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=51cbf152-9db1-4005-8286-2cd102110732) |
+| KS-20261202-01 | 2026-12-02 | 공급 | 공식 | 초보자를 위한 테이블탑 롤플레잉 게임(TTRPG) 광고 사전 준비 가이드 (블로그 신규 글, 분류 Creator Tips·Games·Partners, 글쓴이 Dan Thut) | [링크](https://updates.kickstarter.com/the-beginners-prelaunch-playbook-for-tabletop-role-playing-game-ads/) |
+| KS-20261202-02 | 2026-12-02 | 공급 | 공식 | 나이마 모라가 할머니 엘리자베스 캐틀렛을 다룬 다큐멘터리 🎞️ #interview #documentary — ELIZABETH SPEAKS는 혁명적인 예술가 엘리자베스 캐틀렛의 알려지지 않은 이야기를 | [링크](https://www.youtube.com/shorts/gWHzQH5n7K0) |
+| KS-20261202-03 | 2026-12-02 | 수요 | 관찰 | 구글플레이 버전 3.43.0 (업데이트 날짜 2026-12-02). 기존 확인은 3.43.0 (업데이트 날짜 2026-10-08). 릴리즈노트 문구 없음 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter) |
