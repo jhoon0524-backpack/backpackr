@@ -306,3 +306,5 @@ WZ-20261201-08 | 2026-12-01 | https://www.wadiz.io/ | 메인 페이지 'Looking 
 WZ-20261201-09 | 2026-12-01 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에 나타남: Wadiz Awards (web/wevent/722, utm_campaign=261201_all___quickmenu) (2026-11-30 목록에 없음) | 공급 | 관찰
 WZ-20261201-10 | 2026-12-01 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에 나타남: Gift Week (web/wevent/720, utm_campaign=261201_all___quickmenu) (2026-11-30 목록에 없음) | 공급 | 관찰
 WZ-20261201-11 | 2026-12-01 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 목록에서 사라짐: Coupon (2026-11-30 고정 메뉴 Wadiz Story, Benefits, Coupon, EndingSoon, MakerGuide에 포함) | 공급 | 관찰
+WZ-20261202-01 | 2026-12-02 | https://job.wadiz.io/ko/recruit | 공고 203979(Java 백엔드 개발자 - 회원 개발)가 채용 목록(전체 13건)에서 사라짐(공고 페이지 404). 2026-12-01 목록 14건에 포함. dueDate 2026-12-07T00:59:59Z | 조직 | 관찰
+WZ-20261202-02 | 2026-12-02 | https://www.wadiz.io/web/maker/makercenter/board/event/386 | [기획전/모집연장] 와디즈 어워즈 2026 기획전 참여 메이커 모집 (~12/21) 2026.10.22 ~ 2026.12.21. 기존 기록(WZ-20261022-03) (~11/30) 2026.10.22 ~ 2026.11.30 | 공급 | 관찰
