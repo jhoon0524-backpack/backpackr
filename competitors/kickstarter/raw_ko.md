@@ -188,3 +188,7 @@
 | KS-20261202-01 | 2026-12-02 | 공급 | 공식 | 초보자를 위한 테이블탑 롤플레잉 게임(TTRPG) 광고 사전 준비 가이드 (블로그 신규 글, 분류 Creator Tips·Games·Partners, 글쓴이 Dan Thut) | [링크](https://updates.kickstarter.com/the-beginners-prelaunch-playbook-for-tabletop-role-playing-game-ads/) |
 | KS-20261202-02 | 2026-12-02 | 공급 | 공식 | 나이마 모라가 할머니 엘리자베스 캐틀렛을 다룬 다큐멘터리 🎞️ #interview #documentary — ELIZABETH SPEAKS는 혁명적인 예술가 엘리자베스 캐틀렛의 알려지지 않은 이야기를 | [링크](https://www.youtube.com/shorts/gWHzQH5n7K0) |
 | KS-20261202-03 | 2026-12-02 | 수요 | 관찰 | 구글플레이 버전 3.43.0 (업데이트 날짜 2026-12-02). 기존 확인은 3.43.0 (업데이트 날짜 2026-10-08). 릴리즈노트 문구 없음 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter) |
+| KS-20261203-01 | 2026-12-03 | 공급 | 공식 | 크리스토퍼 틴은 미래를 작곡하고 있다 \| On Belief — 🎼 그래미상을 두 번 받은 작곡가이자 지휘자 크리스토퍼 틴이 자신의 창작 과정에 대해 털어놓는다 (유튜브 영상, 2026-12-03 게시) | [링크](https://www.youtube.com/watch?v=NhpFJhdbgZw) |
+| KS-20261203-02 | 2026-12-03 | 공급 | 공식 | 책임감 있는 예술가가 된다는 것에 대한 찰리 스티크니의 이야기 \| On Belief (유튜브 영상, 2026-12-03 게시) | [링크](https://www.youtube.com/watch?v=ytywUX5vv7E) |
+| KS-20261203-03 | 2026-12-02 | 수요 | 관찰 | 구글플레이 버전 3.44.0 (업데이트 날짜 2026-12-02). 기존 확인은 3.43.0 (업데이트 날짜 2026-12-02). 릴리즈노트 문구 없음 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter) |
+| KS-20261203-04 | 2026-12-02 | 수요 | 외부 | [Android ★5 v3.43.0] 이건 성과 곡선의 맨 위에 바늘을 계속 머물게 하는 놀라운 방법이다... 둘러보라. 간청하라. 애원하라. 후원하라!!!!! | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=41bc254a-f17a-4f0b-8f10-7b0d21d2b12a) |
