@@ -138,3 +138,5 @@ MK-20261202-33 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | • 
 MK-20261202-34 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | • 100年先まで受け継ぐ技術の逸品。世界が待ち望んだ“一生もの”のうまみ鍋が登場。（ヤマコー株式会社） | 공급 | 공식
 MK-20261202-35 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | • 【自衛隊納入実績】過酷環境で証明された“一度きりで終わらない”撥水スプレー（合同会社uchiko） | 공급 | 공식
 MK-20261202-36 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | 当社は今後も、実行者、サポーター、パートナーをはじめ様々な人々をつなぎ、企画からデビュー、その先の事業成長まで挑戦者に伴走しながら、 | 공급 | 공식
+MK-20261203-01 | 2026-12-03 | https://www.makuake.co.jp/files/uploads/fl9EWVNVEGJVV1FCVFleVxBEWFUQY0fre849grthrttht.pdf | Notice Regarding the Status of Acquisition of Treasury Shares: Total number of shares acquired 83,300 shares, Total amount of acquisition price of shares 65,834,400 yen, From November 9, 2026 to November 30, 2026 | 수익 | 공식
+MK-20261203-02 | 2026-12-03 | https://apps.apple.com/jp/app/id1274816320 | 앱스토어 버전 4.9.5 (2026-12-03T06:57Z 배포) アップデート: "・軽微な修正をしました。" (기존 확인 4.9.4) | 수요 | 관찰
