@@ -103,3 +103,5 @@ GF-20261202-08 | 2026-12-02 | https://gamefound.com/en/blog/post/gamefound-play-
 GF-20261202-09 | 2026-12-02 | https://gamefound.com/en/blog/post/gamefound-play-here-to-slay-dungeons | If you’re a creator and would like to bring your game to Gamefound Play, get in touch | 공급 | 공식
 GF-20261202-10 | 2026-12-02 | https://gamefound.com/en | 메인 페이지 배너 변경: "We’re excited to introduce Gamefound Play — A new service that brings board games to your browser. PLAY NOW" (2026-12-01에는 "RPG Party 2026 Recap") | 수요 | 관찰
 GF-20261202-11 | 2026-12-02 | https://help.gamefound.com/article/745-how-to-use-text-editor | 'How to Use Text Editor' 문서 수정됨 (sitemap lastmod 2026-12-02T10:48:03Z, Last updated on December 2, 2026). 변경 내용 본문에 명시 없음 | 공급 | 관찰
+GF-20261203-01 | 2026-12-03 | https://career.gamefound.com | 채용 공고 삭제: "Junior New Business Manager (tech)" (Wrocław) — 2026-12-02 목록에 있었고 2026-12-03 목록에 없음. 현재 공고 3건 | 조직 | 관찰
+GF-20261203-02 | 2026-12-03 | https://career.gamefound.com | 채용 공고 삭제: "Junior Business Assistant" (Wrocław) — 2026-12-02 목록에 있었고 2026-12-03 목록에 없음. 현재 공고 3건 | 조직 | 관찰
