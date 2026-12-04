@@ -140,3 +140,16 @@ MK-20261202-35 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | • 
 MK-20261202-36 | 2026-12-02 | https://www.makuake.co.jp/news/archives/405 | 当社は今後も、実行者、サポーター、パートナーをはじめ様々な人々をつなぎ、企画からデビュー、その先の事業成長まで挑戦者に伴走しながら、 | 공급 | 공식
 MK-20261203-01 | 2026-12-03 | https://www.makuake.co.jp/files/uploads/fl9EWVNVEGJVV1FCVFleVxBEWFUQY0fre849grthrttht.pdf | Notice Regarding the Status of Acquisition of Treasury Shares: Total number of shares acquired 83,300 shares, Total amount of acquisition price of shares 65,834,400 yen, From November 9, 2026 to November 30, 2026 | 수익 | 공식
 MK-20261203-02 | 2026-12-03 | https://apps.apple.com/jp/app/id1274816320 | 앱스토어 버전 4.9.5 (2026-12-03T06:57Z 배포) アップデート: "・軽微な修正をしました。" (기존 확인 4.9.4) | 수요 | 관찰
+MK-20261204-01 | 2026-12-04 | https://www.makuake.co.jp/news/archives/406 | 株式会社マクアケ（以下、当社）は、台湾でクラウドファンディングプラットフォームを運営するZECZEC CO., LTD.（以下、ZECZEC）と、日台における事業機会の創出と国際的な事業展開の促進に向けた基本合意書（MOU）を締結しました。 | 공급 | 공식
+MK-20261204-02 | 2026-12-04 | https://www.makuake.co.jp/news/archives/406 | 当社が2026年11月18日（水）にZECZEC社と日本初となるオフラインの共催説明会を開催した際には多くの事業者（以下、実行者）が参加し、参加者アンケートにて「1年以内に具体的に進めたい」と回答した方が8割弱 | 공급 | 공식
+MK-20261204-03 | 2026-12-04 | https://www.makuake.co.jp/news/archives/406 | 今回の合意は、この「Makuake」後の選択肢を、国内にとどまらず「海外（台湾）市場」へと広げるためのものです。 | 공급 | 공식
+MK-20261204-04 | 2026-12-04 | https://www.makuake.co.jp/news/archives/406 | ① 日本企業の台湾進出支援 「Makuake」で新商品デビューを果たし、応援購入を集めた日本の実行者に対し、台湾市場進出の次なるステップとして、ZECZECが運営するプラットフォームでのプロジェクト実施をサポートします。 | 공급 | 공식
+MK-20261204-05 | 2026-12-04 | https://www.makuake.co.jp/news/archives/406 | ② 台湾企業の日本展開サポートと相互紹介 台湾でZECZECでの実績のある現地企業が日本市場に進出する際、「Makuake」での新商品デビューを支援します。 | 공급 | 공식
+MK-20261204-06 | 2026-12-04 | https://www.makuake.co.jp/news/archives/406 | ③ 共同プロモーション及び市場知見の交換 越境に関心を持つ日台の実行者に向け、共同でのセミナーや説明会、イベントの開催を予定しています。 | 공급 | 공식
+MK-20261204-07 | 2026-12-04 | https://www.makuake.co.jp/news/archives/406 | 新商品の企画（Plan）・デビュー（Debut）・拡販（Growth）を一気通貫で支援する「PDGサイクル」を通じて「商品・サービスの企画から拡販まで生活者を知りつづけ売りつづけられる共創循環プラットフォーム」を目指します。 | 공급 | 공식
+MK-20261204-08 | 2026-12-04 | https://www.makuake.co.jp/news/archives/406 | 事業内容：嘖嘖は、「クラウドファンディング（Crowdfunding）」「プリオーダー（Pre-order）」「サブスクリプション型ファンディング（Subscription）」「アンコール（Encore）」といった多様なサービスを提供するクラウドファンディングプラットフォームです。 | 공급 | 공식
+MK-20261204-09 | 2026-12-04 | https://www.makuake.co.jp/news/archives/406 | 全国約100社の金融機関との連携により日本各地の事業者が活用しているほか、国内外の流通パートナーとも連携し、プロジェクト終了後も事業が広がるよう支援しています。 | 공급 | 공식
+MK-20261204-10 | 2026-12-04 | https://www.makuake.co.jp/news/archives/406 | 「Makuake」での新商品デビュー後、楽天市場・Yahoo!ショッピング・TikTok Shopといった大手ECモールへの出品・販売・プロモーション・物流を代行し、挑戦者の持続的な事業成長を支援します。 | 공급 | 공식
+MK-20261204-11 | 2026-12-03 | https://magazine.makuake.com/articles/latticeandlife-latticemini | Makuake News 【もうすぐ開始】3Dプリントの「超小型携帯枕」が誕生。バッグに掛けて、休憩を持ち歩く！ 2026/12/03 | 공급 | 공식
+MK-20261204-12 | 2026-12-04 | https://magazine.makuake.com/articles/xtool-c1-color-cutter | Makuake News 【もうすぐ開始】つくる、が変わる。スキャンもプリントもカットもこれ1台な「フルカラー対応カッティングマシン」 2026/12/04 | 공급 | 공식
+MK-20261204-13 | 2026-11-30 | https://play.google.com/store/apps/details?id=com.ca_crowdfunding.makuake_android | 구글플레이 com.ca_crowdfunding.makuake_android 스토어 버전 표기 4.9.4 (기존 확인 4.9.2). 업데이트일 2026/11/30 그대로. 릴리즈노트 미표기 | 수요 | 관찰

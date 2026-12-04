@@ -141,3 +141,16 @@
 | MK-20261202-36 | 2026-12-02 | 공급 | 공식 | 당사는 앞으로도 실행자, 서포터, 파트너를 비롯한 다양한 사람들을 연결하고, 기획부터 데뷔, 그 이후의 사업 성장까지 도전자와 함께하면서, | [링크](https://www.makuake.co.jp/news/archives/405) |
 | MK-20261203-01 | 2026-12-03 | 수익 | 공식 | 자기주식(회사가 자기 회사 주식을 사들이는 것) 취득 현황 공시: 취득한 주식 수 83,300주, 취득 금액 합계 65,834,400엔, 기간 2026년 11월 9일~2026년 11월 30일 | [링크](https://www.makuake.co.jp/files/uploads/fl9EWVNVEGJVV1FCVFleVxBEWFUQY0fre849grthrttht.pdf) |
 | MK-20261203-02 | 2026-12-03 | 수요 | 관찰 | 앱스토어 버전 4.9.5 (2026-12-03T06:57Z 배포) 업데이트 내용: "・작은 수정을 했습니다." (기존 확인 4.9.4) | [링크](https://apps.apple.com/jp/app/id1274816320) |
+| MK-20261204-01 | 2026-12-04 | 공급 | 공식 | 주식회사 마쿠아케(이하 당사)는 대만에서 크라우드펀딩 플랫폼을 운영하는 ZECZEC CO., LTD.(이하 ZECZEC)와, 일본·대만 간 사업 기회를 만들고 국제적인 사업 전개를 촉진하기 위한 기본합의서(MOU)를 체결했습니다. | [링크](https://www.makuake.co.jp/news/archives/406) |
+| MK-20261204-02 | 2026-12-04 | 공급 | 공식 | 당사가 2026년 11월 18일(수)에 ZECZEC사와 일본 최초의 오프라인 공동 설명회를 열었을 때 많은 사업자(이하 실행자)가 참가했고, 참가자 설문에서 "1년 안에 구체적으로 진행하고 싶다"고 답한 사람이 80% 조금 못 미침 | [링크](https://www.makuake.co.jp/news/archives/406) |
+| MK-20261204-03 | 2026-12-04 | 공급 | 공식 | 이번 합의는 'Makuake' 이후의 선택지를 국내에 그치지 않고 '해외(대만) 시장'으로 넓히기 위한 것입니다. | [링크](https://www.makuake.co.jp/news/archives/406) |
+| MK-20261204-04 | 2026-12-04 | 공급 | 공식 | ① 일본 기업의 대만 진출 지원 — 'Makuake'에서 신상품을 처음 선보이고 응원구매를 모은 일본 실행자에게, 대만 시장 진출의 다음 단계로 ZECZEC가 운영하는 플랫폼에서 프로젝트를 진행하도록 지원합니다. | [링크](https://www.makuake.co.jp/news/archives/406) |
+| MK-20261204-05 | 2026-12-04 | 공급 | 공식 | ② 대만 기업의 일본 진출 지원과 상호 소개 — 대만 ZECZEC에서 실적이 있는 현지 기업이 일본 시장에 진출할 때, 'Makuake'에서 신상품을 처음 선보이도록 지원합니다. | [링크](https://www.makuake.co.jp/news/archives/406) |
+| MK-20261204-06 | 2026-12-04 | 공급 | 공식 | ③ 공동 프로모션과 시장 정보 교환 — 해외 진출에 관심 있는 일본·대만 실행자를 위해 공동 세미나, 설명회, 이벤트를 열 예정입니다. | [링크](https://www.makuake.co.jp/news/archives/406) |
+| MK-20261204-07 | 2026-12-04 | 공급 | 공식 | 신상품의 기획(Plan)·데뷔(Debut)·판매 확대(Growth)를 한 번에 이어서 지원하는 'PDG 사이클'을 통해 '상품·서비스의 기획부터 판매 확대까지 소비자를 계속 알고 계속 팔 수 있는 공동 창조 순환 플랫폼'을 목표로 합니다. | [링크](https://www.makuake.co.jp/news/archives/406) |
+| MK-20261204-08 | 2026-12-04 | 공급 | 공식 | (ZECZEC 회사 개요) 사업 내용: 嘖嘖(ZECZEC)는 '크라우드펀딩(Crowdfunding)', '프리오더(Pre-order)', '구독형 펀딩(Subscription)', '앙코르(Encore)' 등 여러 서비스를 제공하는 크라우드펀딩 플랫폼입니다. | [링크](https://www.makuake.co.jp/news/archives/406) |
+| MK-20261204-09 | 2026-12-04 | 공급 | 공식 | 전국 약 100개 금융기관과의 제휴로 일본 각지의 사업자가 이용하고 있으며, 국내외 유통 파트너와도 제휴해 프로젝트가 끝난 뒤에도 사업이 넓어지도록 지원하고 있습니다. | [링크](https://www.makuake.co.jp/news/archives/406) |
+| MK-20261204-10 | 2026-12-04 | 공급 | 공식 | ('Makuake STORE for EC몰' 서비스) 'Makuake'에서 신상품을 처음 선보인 뒤, 라쿠텐 이치바·Yahoo!쇼핑·TikTok Shop 같은 대형 EC몰에 상품 등록·판매·프로모션·물류를 대신 해 주어 도전자의 지속적인 사업 성장을 지원합니다. | [링크](https://www.makuake.co.jp/news/archives/406) |
+| MK-20261204-11 | 2026-12-03 | 공급 | 공식 | (마쿠아케 매거진 신착 기사) Makuake News 【곧 시작】3D 프린트로 만든 '초소형 휴대 베개'가 탄생. 가방에 걸고 휴식을 들고 다닌다! 2026/12/03 | [링크](https://magazine.makuake.com/articles/latticeandlife-latticemini) |
+| MK-20261204-12 | 2026-12-04 | 공급 | 공식 | (마쿠아케 매거진 신착 기사) Makuake News 【곧 시작】만드는 방식이 바뀐다. 스캔·프린트·커팅을 이것 1대로 하는 '풀컬러 대응 커팅 머신' 2026/12/04 | [링크](https://magazine.makuake.com/articles/xtool-c1-color-cutter) |
+| MK-20261204-13 | 2026-11-30 | 수요 | 관찰 | 구글플레이 com.ca_crowdfunding.makuake_android 스토어 버전 표기 4.9.4 (기존 확인 4.9.2). 업데이트일은 2026/11/30 그대로. 릴리즈노트 미표기 | [링크](https://play.google.com/store/apps/details?id=com.ca_crowdfunding.makuake_android) |
