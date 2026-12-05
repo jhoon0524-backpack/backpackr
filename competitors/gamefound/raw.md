@@ -106,3 +106,4 @@ GF-20261202-11 | 2026-12-02 | https://help.gamefound.com/article/745-how-to-use-
 GF-20261203-01 | 2026-12-03 | https://career.gamefound.com | 채용 공고 삭제: "Junior New Business Manager (tech)" (Wrocław) — 2026-12-02 목록에 있었고 2026-12-03 목록에 없음. 현재 공고 3건 | 조직 | 관찰
 GF-20261203-02 | 2026-12-03 | https://career.gamefound.com | 채용 공고 삭제: "Junior Business Assistant" (Wrocław) — 2026-12-02 목록에 있었고 2026-12-03 목록에 없음. 현재 공고 3건 | 조직 | 관찰
 GF-20261204-01 | 2026-12-04 | https://gamefound.com/en | 메인 페이지 배너 변경: "Help shape the Scoundrels campaign! Cast your vote and decide which character joins the heist. VOTE NOW" (2026-12-03에는 Gamefound Play 배너) | 수요 | 관찰
+GF-20261205-01 | 2026-12-05 | https://gamefound.com/en | 메인 페이지 상단 배너 표시 없음 (2026-12-04에는 "Help shape the Scoundrels campaign! Cast your vote and decide which character joins the heist. VOTE NOW" 배너). 2회 조회 모두 같음 | 수요 | 관찰
