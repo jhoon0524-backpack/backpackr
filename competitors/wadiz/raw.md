@@ -335,3 +335,5 @@ WZ-20261204-19 | 2026-12-04 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴
 WZ-20261204-20 | 2026-12-04 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에서 사라짐: AI Assistant (2026-12-03 목록에 포함) | 공급 | 관찰
 WZ-20261204-21 | 2026-12-04 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에서 사라짐: Saber Watch (2026-12-03 목록에 포함) | 공급 | 관찰
 WZ-20261204-22 | 2026-12-04 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에서 사라짐: NEXT TREND (2026-12-03 목록에 포함) | 공급 | 관찰
+WZ-20261205-01 | 2026-12-04 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=cd634f2d-cdc0-43ed-8718-ca3418bd630e | [Android ★1 v26.49.0] 알림지옥 | 수요 | 외부
+WZ-20261205-02 | 2026-12-04 | https://apps.apple.com/kr/app/id1107828621?see-all=reviews | [iOS ★4 v26.49.2] 도요 — 너무 좋아요 끝없이 흐르는 강물 | 수요 | 외부
