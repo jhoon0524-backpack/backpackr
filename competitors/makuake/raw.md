@@ -153,3 +153,6 @@ MK-20261204-10 | 2026-12-04 | https://www.makuake.co.jp/news/archives/406 | 「M
 MK-20261204-11 | 2026-12-03 | https://magazine.makuake.com/articles/latticeandlife-latticemini | Makuake News 【もうすぐ開始】3Dプリントの「超小型携帯枕」が誕生。バッグに掛けて、休憩を持ち歩く！ 2026/12/03 | 공급 | 공식
 MK-20261204-12 | 2026-12-04 | https://magazine.makuake.com/articles/xtool-c1-color-cutter | Makuake News 【もうすぐ開始】つくる、が変わる。スキャンもプリントもカットもこれ1台な「フルカラー対応カッティングマシン」 2026/12/04 | 공급 | 공식
 MK-20261204-13 | 2026-11-30 | https://play.google.com/store/apps/details?id=com.ca_crowdfunding.makuake_android | 구글플레이 com.ca_crowdfunding.makuake_android 스토어 버전 표기 4.9.4 (기존 확인 4.9.2). 업데이트일 2026/11/30 그대로. 릴리즈노트 미표기 | 수요 | 관찰
+MK-20261207-01 | 2026-12-07 | https://magazine.makuake.com/articles/regzaartview | Makuake News 【もうすぐ開始】“あのREGZA”が「アートを飾る大画面」を開発！繊細な筆のタッチまでリアルに表現 2026/12/07 | 공급 | 공식
+MK-20261207-02 | 2026-12-07 | https://magazine.makuake.com/articles/bloomin8 | Makuake News 【もうすぐ開始】紙の質感×最新テクノロジー！世界で5億円突破の「多機能AIスマートギャラリー」が日本に上陸 2026/12/07 | 공급 | 공식
+MK-20261207-03 | 2026-12-04 | https://play.google.com/store/apps/details?id=com.ca_crowdfunding.makuake_android | 구글플레이 com.ca_crowdfunding.makuake_android 스토어 업데이트일 표기 2026/12/04 (기존 확인 2026/11/30). 버전 표기 4.9.4 그대로. 릴리즈노트 미표기 | 수요 | 관찰

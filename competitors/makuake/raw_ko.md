@@ -154,3 +154,6 @@
 | MK-20261204-11 | 2026-12-03 | 공급 | 공식 | (마쿠아케 매거진 신착 기사) Makuake News 【곧 시작】3D 프린트로 만든 '초소형 휴대 베개'가 탄생. 가방에 걸고 휴식을 들고 다닌다! 2026/12/03 | [링크](https://magazine.makuake.com/articles/latticeandlife-latticemini) |
 | MK-20261204-12 | 2026-12-04 | 공급 | 공식 | (마쿠아케 매거진 신착 기사) Makuake News 【곧 시작】만드는 방식이 바뀐다. 스캔·프린트·커팅을 이것 1대로 하는 '풀컬러 대응 커팅 머신' 2026/12/04 | [링크](https://magazine.makuake.com/articles/xtool-c1-color-cutter) |
 | MK-20261204-13 | 2026-11-30 | 수요 | 관찰 | 구글플레이 com.ca_crowdfunding.makuake_android 스토어 버전 표기 4.9.4 (기존 확인 4.9.2). 업데이트일은 2026/11/30 그대로. 릴리즈노트 미표기 | [링크](https://play.google.com/store/apps/details?id=com.ca_crowdfunding.makuake_android) |
+| MK-20261207-01 | 2026-12-07 | 공급 | 공식 | (마쿠아케 매거진 신착 기사) Makuake News 【곧 시작】'그 REGZA'가 '예술 작품을 걸어 두는 대화면'을 개발! 섬세한 붓 터치까지 실감 나게 표현 2026/12/07 | [링크](https://magazine.makuake.com/articles/regzaartview) |
+| MK-20261207-02 | 2026-12-07 | 공급 | 공식 | (마쿠아케 매거진 신착 기사) Makuake News 【곧 시작】종이 질감×최신 기술! 세계에서 5억 엔을 돌파한 '다기능 AI 스마트 갤러리'가 일본에 상륙 2026/12/07 | [링크](https://magazine.makuake.com/articles/bloomin8) |
+| MK-20261207-03 | 2026-12-04 | 수요 | 관찰 | 구글플레이 com.ca_crowdfunding.makuake_android 스토어 업데이트일 표기 2026/12/04 (기존 확인 2026/11/30). 버전 표기 4.9.4 그대로. 릴리즈노트 미표기 | [링크](https://play.google.com/store/apps/details?id=com.ca_crowdfunding.makuake_android) |
