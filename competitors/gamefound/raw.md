@@ -107,3 +107,6 @@ GF-20261203-01 | 2026-12-03 | https://career.gamefound.com | 채용 공고 삭�
 GF-20261203-02 | 2026-12-03 | https://career.gamefound.com | 채용 공고 삭제: "Junior Business Assistant" (Wrocław) — 2026-12-02 목록에 있었고 2026-12-03 목록에 없음. 현재 공고 3건 | 조직 | 관찰
 GF-20261204-01 | 2026-12-04 | https://gamefound.com/en | 메인 페이지 배너 변경: "Help shape the Scoundrels campaign! Cast your vote and decide which character joins the heist. VOTE NOW" (2026-12-03에는 Gamefound Play 배너) | 수요 | 관찰
 GF-20261205-01 | 2026-12-05 | https://gamefound.com/en | 메인 페이지 상단 배너 표시 없음 (2026-12-04에는 "Help shape the Scoundrels campaign! Cast your vote and decide which character joins the heist. VOTE NOW" 배너). 2회 조회 모두 같음 | 수요 | 관찰
+GF-20261208-01 | 2026-12-08 | https://help.gamefound.com/article/260-pledge-and-payment-statuses-what-do-they-mean | 'Pledge and payment statuses - what do they mean?' 문서 수정됨 (sitemap lastmod 2026-12-08T13:19:02Z, Last updated on December 8, 2026). 변경 내용 본문에 명시 없음 | 수요 | 관찰
+GF-20261208-02 | 2026-12-08 | https://gamefound.com/en | 메인 페이지 배너 표시: "We’re excited to introduce Gamefound Play — A new service that brings board games to your browser. PLAY NOW" (2026-12-05~2026-12-07에는 배너 표시 없음) | 수요 | 관찰
+GF-20261208-03 | 2026-12-08 | https://career.gamefound.com | 채용 공고 삭제: "Senior B2B Marketing Specialist" (Wrocław) — 2026-12-03 기록 목록에 있었고 2026-12-08 목록에 없음. 현재 공고 2건 | 조직 | 관찰

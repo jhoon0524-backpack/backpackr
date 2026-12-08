@@ -157,3 +157,6 @@
 | MK-20261207-01 | 2026-12-07 | 공급 | 공식 | (마쿠아케 매거진 신착 기사) Makuake News 【곧 시작】'그 REGZA'가 '예술 작품을 걸어 두는 대화면'을 개발! 섬세한 붓 터치까지 실감 나게 표현 2026/12/07 | [링크](https://magazine.makuake.com/articles/regzaartview) |
 | MK-20261207-02 | 2026-12-07 | 공급 | 공식 | (마쿠아케 매거진 신착 기사) Makuake News 【곧 시작】종이 질감×최신 기술! 세계에서 5억 엔을 돌파한 '다기능 AI 스마트 갤러리'가 일본에 상륙 2026/12/07 | [링크](https://magazine.makuake.com/articles/bloomin8) |
 | MK-20261207-03 | 2026-12-04 | 수요 | 관찰 | 구글플레이 com.ca_crowdfunding.makuake_android 스토어 업데이트일 표기 2026/12/04 (기존 확인 2026/11/30). 버전 표기 4.9.4 그대로. 릴리즈노트 미표기 | [링크](https://play.google.com/store/apps/details?id=com.ca_crowdfunding.makuake_android) |
+| MK-20261208-01 | 2026-12-08 | 공급 | 공식 | (마쿠아케 매거진 신착 기사) Makuake News 【곧 시작】향과 단맛이 극적으로 바뀐다. 'SHUWAN'에서 소주·진 오유와리(뜨거운 물에 타서 마시는 방식) 전용 술잔이 탄생 2026/12/08 | [링크](https://magazine.makuake.com/articles/shuwan_yuwariwan) |
+| MK-20261208-02 | 2026-12-08 | 공급 | 공식 | (마쿠아케 매거진 특집 기사) 연말 대청소를 아주 편하게 끝낸다! 아직 Makuake에서만 살 수 있는 '시간 절약 청소용품'이 가득! 2026/12/08 | [링크](https://magazine.makuake.com/articles/makuake-yearend-cleaning) |
+| MK-20261208-03 | 2026-12-08 | 공급 | 공식 | (마쿠아케 매거진 신착 기사) Makuake News 【곧 시작】'세운 채로 연다'가 여행의 새 상식! 원하는 물건에 3초 만에 접근하는 여행 가방 'cctogo ChillCase' 2026/12/08 | [링크](https://magazine.makuake.com/articles/cctogo_chillcase) |

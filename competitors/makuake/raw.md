@@ -156,3 +156,6 @@ MK-20261204-13 | 2026-11-30 | https://play.google.com/store/apps/details?id=com.
 MK-20261207-01 | 2026-12-07 | https://magazine.makuake.com/articles/regzaartview | Makuake News 【もうすぐ開始】“あのREGZA”が「アートを飾る大画面」を開発！繊細な筆のタッチまでリアルに表現 2026/12/07 | 공급 | 공식
 MK-20261207-02 | 2026-12-07 | https://magazine.makuake.com/articles/bloomin8 | Makuake News 【もうすぐ開始】紙の質感×最新テクノロジー！世界で5億円突破の「多機能AIスマートギャラリー」が日本に上陸 2026/12/07 | 공급 | 공식
 MK-20261207-03 | 2026-12-04 | https://play.google.com/store/apps/details?id=com.ca_crowdfunding.makuake_android | 구글플레이 com.ca_crowdfunding.makuake_android 스토어 업데이트일 표기 2026/12/04 (기존 확인 2026/11/30). 버전 표기 4.9.4 그대로. 릴리즈노트 미표기 | 수요 | 관찰
+MK-20261208-01 | 2026-12-08 | https://magazine.makuake.com/articles/shuwan_yuwariwan | Makuake News 【もうすぐ開始】香りと甘みが、劇的に変わる。「SHUWAN」から焼酎&ジンのお湯割り専用酒器が誕生 2026/12/08 | 공급 | 공식
+MK-20261208-02 | 2026-12-08 | https://magazine.makuake.com/articles/makuake-yearend-cleaning | 特集 大掃除は超ラクに完了！まだMakuakeでしか買えない「時短お掃除グッズ」がたくさん！ 2026/12/08 | 공급 | 공식
+MK-20261208-03 | 2026-12-08 | https://magazine.makuake.com/articles/cctogo_chillcase | Makuake News 【もうすぐ開始】“立てたまま開く”が旅の新常識！欲しいものに3秒アクセスのスーツケース「cctogo ChillCase」 2026/12/08 | 공급 | 공식
