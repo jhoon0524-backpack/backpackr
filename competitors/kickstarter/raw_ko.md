@@ -205,3 +205,6 @@
 | KS-20261208-03 | 2026-12-06 | 수요 | 외부 | [iOS ★1 v5.38.0] 끔찍한 스팸 — 킥스타터 앱을 건드릴 때마다 내가 요청하지도 않은 제3자 뉴스레터에 구독된다. | [링크](https://apps.apple.com/us/app/id596961532?see-all=reviews) |
 | KS-20261208-04 | 2026-12-07 | 수요 | 외부 | [Android ★5 v3.44.0] 함께할 수 있어 기쁘고, 좋은 일도 하고 리워드도 받는다. | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=66c87ea0-2b7d-4879-b694-78442a13bdab) |
 | KS-20261208-05 | 2026-12-07 | 수요 | 외부 | [Android ★5 v3.44.0] 사용하기도 쉽다. | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=1ecac26a-a827-4285-b7d4-ef809ce3a573) |
+| KS-20261209-01 | 2026-12-09 | 공급 | 공식 | 킥스타터 스태프 픽: 눈에 띄는 인디 게임 프로젝트 10선 (블로그 신규 글, 게임·후원자 카테고리, 글쓴이 Cam Bradley) | [링크](https://updates.kickstarter.com/kickstarter-staff-picks-10-standout-indie-games-projects/) |
+| KS-20261209-02 | 2026-12-09 | 수요 | 관찰 | 구글플레이 앱 버전 3.44.1 (업데이트 2026-12-09). 이전 확인 3.44.0 (업데이트 2026-12-02). 릴리즈노트 문구 없음 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter) |
+| KS-20261209-03 | 2026-12-08 | 수요 | 외부 | [Android ★1 v3.44.0] 프로젝트가 공개(라이브)돼도 페이지가 갱신되지 않는다. | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=0adff192-05da-4817-8b4e-9ae6f23a6e5f) |
