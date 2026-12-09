@@ -160,3 +160,5 @@
 | MK-20261208-01 | 2026-12-08 | 공급 | 공식 | (마쿠아케 매거진 신착 기사) Makuake News 【곧 시작】향과 단맛이 극적으로 바뀐다. 'SHUWAN'에서 소주·진 오유와리(뜨거운 물에 타서 마시는 방식) 전용 술잔이 탄생 2026/12/08 | [링크](https://magazine.makuake.com/articles/shuwan_yuwariwan) |
 | MK-20261208-02 | 2026-12-08 | 공급 | 공식 | (마쿠아케 매거진 특집 기사) 연말 대청소를 아주 편하게 끝낸다! 아직 Makuake에서만 살 수 있는 '시간 절약 청소용품'이 가득! 2026/12/08 | [링크](https://magazine.makuake.com/articles/makuake-yearend-cleaning) |
 | MK-20261208-03 | 2026-12-08 | 공급 | 공식 | (마쿠아케 매거진 신착 기사) Makuake News 【곧 시작】'세운 채로 연다'가 여행의 새 상식! 원하는 물건에 3초 만에 접근하는 여행 가방 'cctogo ChillCase' 2026/12/08 | [링크](https://magazine.makuake.com/articles/cctogo_chillcase) |
+| MK-20261209-01 | 2026-12-09 | 공급 | 공식 | (마쿠아케 매거진 신착 기사) Makuake News 【곧 시작】4가지 모드로 전신 케어! 4년에 걸쳐 개발한 최고의 샤워감 '차세대 미용 샤워헤드' 2026/12/09 | [링크](https://magazine.makuake.com/articles/vitabrid-home-spa) |
+| MK-20261209-02 | 2026-12-09 | 조직 | 관찰 | 공고 0000143(일본 진출을 목표로 하는 중국 제조사를 발굴하는 중화권 영업 담당자 모집!, 중화권 영업 담당, 정규직, 게시일 2026-12-09T08:52:58Z)이 채용 목록(전체 8건)에 나타남. 2026-12-08 목록 7건에는 없었음 | [링크](https://hrmos.co/pages/makuake/jobs/0000143) |

@@ -159,3 +159,5 @@ MK-20261207-03 | 2026-12-04 | https://play.google.com/store/apps/details?id=com.
 MK-20261208-01 | 2026-12-08 | https://magazine.makuake.com/articles/shuwan_yuwariwan | Makuake News 【もうすぐ開始】香りと甘みが、劇的に変わる。「SHUWAN」から焼酎&ジンのお湯割り専用酒器が誕生 2026/12/08 | 공급 | 공식
 MK-20261208-02 | 2026-12-08 | https://magazine.makuake.com/articles/makuake-yearend-cleaning | 特集 大掃除は超ラクに完了！まだMakuakeでしか買えない「時短お掃除グッズ」がたくさん！ 2026/12/08 | 공급 | 공식
 MK-20261208-03 | 2026-12-08 | https://magazine.makuake.com/articles/cctogo_chillcase | Makuake News 【もうすぐ開始】“立てたまま開く”が旅の新常識！欲しいものに3秒アクセスのスーツケース「cctogo ChillCase」 2026/12/08 | 공급 | 공식
+MK-20261209-01 | 2026-12-09 | https://magazine.makuake.com/articles/vitabrid-home-spa | Makuake News 【もうすぐ開始】4つのモードで全身ケア！4年をかけて開発した極上浴感の「次世代美容シャワーヘッド」 2026/12/09 | 공급 | 공식
+MK-20261209-02 | 2026-12-09 | https://hrmos.co/pages/makuake/jobs/0000143 | 공고 0000143(日本進出を目指す中国メーカーを発掘する中華圏セールス担当を募集！, 中華圏セールス担当, 正社員, datePosted 2026-12-09T08:52:58Z)이 채용 목록(전체 8건)에 나타남. 2026-12-08 목록 7건에 없음 | 조직 | 관찰
