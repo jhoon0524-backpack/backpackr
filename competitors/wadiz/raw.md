@@ -364,3 +364,6 @@ WZ-20261208-14 | 2026-12-06 | https://apps.apple.com/kr/app/id1107828621?see-all
 WZ-20261208-15 | 2026-12-07 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=12debda9-88ab-4b89-83bd-c13657056cce | [Android ★5 v26.49.0] 좋아요 | 수요 | 외부
 WZ-20261208-16 | 2026-12-07 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=3905acf1-c405-4717-b0be-c24fb93ed2fe | [Android ★5 v-] 새로은이커머스개념. 강추 | 수요 | 외부
 WZ-20261208-17 | 2026-12-07 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=d570ed58-d648-47e7-9f1b-5fd0bcbe3d0e | [Android ★4 v26.49.0] 다양한 아이디 제품 많아서 좋네요 | 수요 | 외부
+WZ-20261209-01 | 2026-12-09 | https://job.wadiz.io/ko/o/240966 | 공고 240966(영업PD)이 채용 목록(전체 4건)에 다시 나타남. 공고 본문 "정규직 · MD·AMD·영업 등 유관 경력 2년 이상". 2026-12-08 목록 4건에 없음 | 조직 | 관찰
+WZ-20261209-02 | 2026-12-09 | https://job.wadiz.io/ko/o/234738 | 공고 234738(콘텐츠 마케터)이 채용 목록(전체 4건)에서 사라짐(공고 페이지 404). 2026-12-08 목록 4건에 포함 | 조직 | 관찰
+WZ-20261209-03 | 2026-12-08 | https://play.google.com/store/apps/details?id=com.markmount.wadiz | 구글플레이 업데이트 날짜 표기 2026. 12. 1. → 2026. 12. 8. (버전 표기 26.49.0 그대로). 릴리즈노트 필드 없음 | 공급 | 관찰
