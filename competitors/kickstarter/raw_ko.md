@@ -208,3 +208,7 @@
 | KS-20261209-01 | 2026-12-09 | 공급 | 공식 | 킥스타터 스태프 픽: 눈에 띄는 인디 게임 프로젝트 10선 (블로그 신규 글, 게임·후원자 카테고리, 글쓴이 Cam Bradley) | [링크](https://updates.kickstarter.com/kickstarter-staff-picks-10-standout-indie-games-projects/) |
 | KS-20261209-02 | 2026-12-09 | 수요 | 관찰 | 구글플레이 앱 버전 3.44.1 (업데이트 2026-12-09). 이전 확인 3.44.0 (업데이트 2026-12-02). 릴리즈노트 문구 없음 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter) |
 | KS-20261209-03 | 2026-12-08 | 수요 | 외부 | [Android ★1 v3.44.0] 프로젝트가 공개(라이브)돼도 페이지가 갱신되지 않는다. | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=0adff192-05da-4817-8b4e-9ae6f23a6e5f) |
+| KS-20261210-01 | 2026-12-10 | 공급 | 공식 | 이 창작자들은 왜 거의 10년 만에 킥스타터로 돌아왔을까? (블로그 신규 글, 분류 Creator Spotlights·Creator Tips, 글쓴이 Kickstarter) | [링크](https://updates.kickstarter.com/why-did-these-creators-return-to-kickstarter-after-almost-a-decade-away/) |
+| KS-20261210-02 | 2026-12-10 | 공급 | 공식 | 완벽주의가 예술과 창의성을 죽이는 방식 #kickstarter #artist #composer #classicalmusic #art (유튜브 쇼츠, 2026-12-10 게시) | [링크](https://www.youtube.com/shorts/6XmUtszjrpk) |
+| KS-20261210-03 | 2026-12-09 | 수요 | 외부 | [iOS ★1 v5.38.0] 사기꾼들 — 좋은 사람들은 거절하고 숫자를 속인다. 가입하자마자 사기꾼들이 받은편지함으로 들어오고 계정에 가짜 돈을 넣는다 | [링크](https://apps.apple.com/us/app/id596961532?see-all=reviews) |
+| KS-20261210-04 | 2026-12-09 | 수요 | 외부 | [Android ★1] 작동하지 않는다 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=352767a6-4c6b-4394-8a3f-4361cc3dd1a9) |
