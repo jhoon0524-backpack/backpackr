@@ -118,3 +118,4 @@
 | GF-20261209-05 | 2026-12-09 | 수요 | 관찰 | 블로그 페이지 맨 위 알림 띠에 표시: "더 위쳐: 노 맨스 랜드 — 한정 시리 미니어처를 받으세요. 사전 주문" (링크에 ref=banner_project-advert_the-witcher-no-mans-land). 이전 기록 없음 | [링크](https://gamefound.com/en/blog) |
 | GF-20261210-01 | 2026-12-10 | 공급 | 관찰 | '환불 처리' 도움말 문서가 수정됨 (사이트맵 수정 시각 2026-12-10T12:15:12Z, 문서 하단 "2026년 12월 10일 마지막 업데이트"). 무엇이 바뀌었는지는 본문에 적혀 있지 않음 | [링크](https://help.gamefound.com/article/85-processing-refunds) |
 | GF-20261210-02 | 2026-12-10 | 수요 | 관찰 | 블로그 페이지 맨 위 알림 띠가 바뀜: "렉사르와 미샤 프리미엄 스태추 — 전설적인 야수 조련사와 충직한 동료를 정교하게 재현. 사전 주문" (링크에 ref=banner_project-advert_rexxar-misha-premium-statue). 2026-12-09에는 '더 위쳐: 노 맨스 랜드' 알림이었음 | [링크](https://gamefound.com/en/blog) |
+| GF-20261211-01 | 2026-12-11 | 수요 | 관찰 | 블로그 페이지 맨 위 알림 띠가 바뀜: "환영합니다, 스카운드럴즈! 에버셰이드 세계 최고의 강도 작전을 펼칠 시간! 지금 후원하기" (링크에 ref=banner_project-advert_scoundrels). 2026-12-10에는 렉사르와 미샤 프리미엄 스태추 | [링크](https://gamefound.com/en/blog) |
