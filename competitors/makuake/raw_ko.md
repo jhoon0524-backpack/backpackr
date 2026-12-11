@@ -163,3 +163,7 @@
 | MK-20261209-01 | 2026-12-09 | 공급 | 공식 | (마쿠아케 매거진 신착 기사) Makuake News 【곧 시작】4가지 모드로 전신 케어! 4년에 걸쳐 개발한 최고의 샤워감 '차세대 미용 샤워헤드' 2026/12/09 | [링크](https://magazine.makuake.com/articles/vitabrid-home-spa) |
 | MK-20261209-02 | 2026-12-09 | 조직 | 관찰 | 공고 0000143(일본 진출을 목표로 하는 중국 제조사를 발굴하는 중화권 영업 담당자 모집!, 중화권 영업 담당, 정규직, 게시일 2026-12-09T08:52:58Z)이 채용 목록(전체 8건)에 나타남. 2026-12-08 목록 7건에는 없었음 | [링크](https://hrmos.co/pages/makuake/jobs/0000143) |
 | MK-20261210-01 | 2026-12-10 | 공급 | 공식 | (마쿠아케 매거진 신착 기사) Makuake News 【곧 시작】감싸서 기다리기만 하면 끝! 언제 어디서나 따뜻한 식사를 즐길 수 있는 '감싸는 전자레인지' 2026/12/10 | [링크](https://magazine.makuake.com/articles/ez_wrapper_8) |
+| MK-20261211-01 | 2026-12-11 | 공급 | 공식 | (마쿠아케 매거진 신착 기사) 특집 전기요금이 신경 쓰이는 겨울에, 난방이 필요 없는 새로운 발상. 일반 판매 전 '입는 난방'으로 집안 냉기 대책! 2026/12/11 | [링크](https://magazine.makuake.com/articles/makuake-warm-winter) |
+| MK-20261211-02 | 2026-12-11 | 공급 | 공식 | (마쿠아케 매거진 신착 기사) Makuake News 【곧 시작】진짜로 부풀고, 진짜로 잰다. 그 'HUAWEI'에서 차세대 웨어러블 혈압계가 새로 등장! 2026/12/11 | [링크](https://magazine.makuake.com/articles/huawei_watch_d3) |
+| MK-20261211-03 | 2026-12-11 | 공급 | 관찰 | 프로젝트 종료 후 서포터(후원자)의 배송지 정보(주소) CSV는 어떻게 다운로드하나요? (도움말 문서 수정 2026-12-11T06:50:35Z) | [링크](https://mkhelp.makuake.com/hc/ja/articles/13793902630169) |
+| MK-20261211-04 | 2026-12-04 | 수요 | 관찰 | 구글플레이 com.ca_crowdfunding.makuake_android 스토어 버전 표기 4.9.5 (기존 확인 4.9.4). 업데이트일은 2026/12/04 그대로. 릴리즈노트 미표기 | [링크](https://play.google.com/store/apps/details?id=com.ca_crowdfunding.makuake_android) |

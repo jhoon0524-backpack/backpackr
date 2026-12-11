@@ -162,3 +162,7 @@ MK-20261208-03 | 2026-12-08 | https://magazine.makuake.com/articles/cctogo_chill
 MK-20261209-01 | 2026-12-09 | https://magazine.makuake.com/articles/vitabrid-home-spa | Makuake News 【もうすぐ開始】4つのモードで全身ケア！4年をかけて開発した極上浴感の「次世代美容シャワーヘッド」 2026/12/09 | 공급 | 공식
 MK-20261209-02 | 2026-12-09 | https://hrmos.co/pages/makuake/jobs/0000143 | 공고 0000143(日本進出を目指す中国メーカーを発掘する中華圏セールス担当を募集！, 中華圏セールス担当, 正社員, datePosted 2026-12-09T08:52:58Z)이 채용 목록(전체 8건)에 나타남. 2026-12-08 목록 7건에 없음 | 조직 | 관찰
 MK-20261210-01 | 2026-12-10 | https://magazine.makuake.com/articles/ez_wrapper_8 | Makuake News 【もうすぐ開始】包んで待つだけ！いつでもどこでも温かい食事が楽しめる「包むレンジ」 2026/12/10 | 공급 | 공식
+MK-20261211-01 | 2026-12-11 | https://magazine.makuake.com/articles/makuake-warm-winter | 特集 電気代が気になる冬に、暖房いらずの新発想。一般発売前の「着る暖房」で在宅の底冷え対策！ 2026/12/11 | 공급 | 공식
+MK-20261211-02 | 2026-12-11 | https://magazine.makuake.com/articles/huawei_watch_d3 | Makuake News 【もうすぐ開始】本当に膨らむ、本当に測れる。あの「HUAWEI」から次世代ウェアラブル血圧計が新登場！ 2026/12/11 | 공급 | 공식
+MK-20261211-03 | 2026-12-11 | https://mkhelp.makuake.com/hc/ja/articles/13793902630169 | プロジェクト終了後、サポーターのお届け先情報（住所）のCSVはどのようにダウンロードできますか？ (도움말 문서 수정 2026-12-11T06:50:35Z) | 공급 | 관찰
+MK-20261211-04 | 2026-12-04 | https://play.google.com/store/apps/details?id=com.ca_crowdfunding.makuake_android | 구글플레이 com.ca_crowdfunding.makuake_android 스토어 버전 표기 4.9.5 (기존 확인 4.9.4). 업데이트일 2026/12/04 그대로. 릴리즈노트 미표기 | 수요 | 관찰
