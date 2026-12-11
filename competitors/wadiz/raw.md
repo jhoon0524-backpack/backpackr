@@ -392,3 +392,10 @@ WZ-20261210-22 | 2026-12-10 | https://www.wadiz.io/ | 메인 페이지 'Looking 
 WZ-20261210-23 | 2026-12-10 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에 나타남: Titanium Pan (funding/422200, utm_campaign=261130_all__422200_global quickmenu) (2026-12-09 목록에 없음) | 공급 | 관찰
 WZ-20261210-24 | 2026-12-10 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에 나타남: Melting Balm (wcomingsoon/rwd/435212, utm_campaign=261127_435212) (2026-12-09 목록에 없음) | 공급 | 관찰
 WZ-20261210-25 | 2026-12-10 | https://www.wadiz.io/ | 메인 배너 목록에 나타남: Question the everyday. Answer with wa:e (wadiz.kr/events/471, MKB_4) (2026-12-09 배너 목록에 없음) | 공급 | 관찰
+WZ-20261211-01 | 2026-12-11 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에 나타남: 1 Humidifier (2026-12-10 목록에 없음) | 수요 | 관찰
+WZ-20261211-02 | 2026-12-11 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에 나타남: 2 Keyboard (2026-12-10 목록에 없음) | 수요 | 관찰
+WZ-20261211-03 | 2026-12-11 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에서 사라짐: Bag (2026-12-10 목록 2번에 포함) | 수요 | 관찰
+WZ-20261211-04 | 2026-12-11 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에서 사라짐: Heater (2026-12-10 목록 3번에 포함) | 수요 | 관찰
+WZ-20261211-05 | 2026-12-11 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에서 사라짐: 100-Day Gift (2026-12-10 목록에 포함, WZ-20261123-10에서 나타남) | 공급 | 관찰
+WZ-20261211-06 | 2026-12-08 | https://play.google.com/store/apps/details?id=com.markmount.wadiz | 구글플레이 버전 표기 26.49.0 → 26.50.0 (업데이트 날짜 2026. 12. 8. 그대로). 릴리즈노트 필드 없음 | 공급 | 관찰
+WZ-20261211-07 | 2026-12-10 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=cffdc3ff-119c-4d35-b278-2f23fb8bfb9d | [Android ★1 v-] 아 짜증나~ 1년 됬나 전에 펀딩하던거 20~30만짜리였는데.. 공홈에서 떨이로 10만원 이하인 만원대 판매중 ㅋㅋㅋ 무려 거진 70프로 세일 ㅋㅋㅋㅋㅋㅋㅋㅋ 그닥 효능도 그럭저럭인데 평범한대 하.. | 수요 | 외부
