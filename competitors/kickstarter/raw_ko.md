@@ -212,3 +212,6 @@
 | KS-20261210-02 | 2026-12-10 | 공급 | 공식 | 완벽주의가 예술과 창의성을 죽이는 방식 #kickstarter #artist #composer #classicalmusic #art (유튜브 쇼츠, 2026-12-10 게시) | [링크](https://www.youtube.com/shorts/6XmUtszjrpk) |
 | KS-20261210-03 | 2026-12-09 | 수요 | 외부 | [iOS ★1 v5.38.0] 사기꾼들 — 좋은 사람들은 거절하고 숫자를 속인다. 가입하자마자 사기꾼들이 받은편지함으로 들어오고 계정에 가짜 돈을 넣는다 | [링크](https://apps.apple.com/us/app/id596961532?see-all=reviews) |
 | KS-20261210-04 | 2026-12-09 | 수요 | 외부 | [Android ★1] 작동하지 않는다 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=352767a6-4c6b-4394-8a3f-4361cc3dd1a9) |
+| KS-20261211-01 | 2026-12-09 | 수요 | 외부 | [iOS ★4 v5.38.0] 쓸 만하다 — 내 목록에서 하트를 지울 때마다 후원한 목록에서도 같이 지워진다.. 고쳐 주세요 | [링크](https://apps.apple.com/us/app/id596961532?see-all=reviews) |
+| KS-20261211-02 | 2026-12-09 | 수요 | 외부 | [iOS ★5 v5.38.0] 멋진 앱 — Kickstand 최고! 정말 좋다. 소통, 라이드 체크인, 일정 잡기가 훨씬 쉬워진다. | [링크](https://apps.apple.com/us/app/id596961532?see-all=reviews) |
+| KS-20261211-03 | 2026-12-10 | 수요 | 외부 | [Android ★5 v3.36.2] 좋은 것을 가장 먼저 손에 넣으세요! | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=2dcd2346-9e85-446a-b4ce-3d1d51990e72) |
