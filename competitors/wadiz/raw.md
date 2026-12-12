@@ -399,3 +399,5 @@ WZ-20261211-04 | 2026-12-11 | https://www.wadiz.io/ | 메인 페이지 'Looking 
 WZ-20261211-05 | 2026-12-11 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에서 사라짐: 100-Day Gift (2026-12-10 목록에 포함, WZ-20261123-10에서 나타남) | 공급 | 관찰
 WZ-20261211-06 | 2026-12-08 | https://play.google.com/store/apps/details?id=com.markmount.wadiz | 구글플레이 버전 표기 26.49.0 → 26.50.0 (업데이트 날짜 2026. 12. 8. 그대로). 릴리즈노트 필드 없음 | 공급 | 관찰
 WZ-20261211-07 | 2026-12-10 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=cffdc3ff-119c-4d35-b278-2f23fb8bfb9d | [Android ★1 v-] 아 짜증나~ 1년 됬나 전에 펀딩하던거 20~30만짜리였는데.. 공홈에서 떨이로 10만원 이하인 만원대 판매중 ㅋㅋㅋ 무려 거진 70프로 세일 ㅋㅋㅋㅋㅋㅋㅋㅋ 그닥 효능도 그럭저럭인데 평범한대 하.. | 수요 | 외부
+WZ-20261211-08 | 2026-12-11 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=c123b086-c0a9-4533-b3a2-b768cfe7d4b5 | [Android ★1 v-] 와디즈로 펀딩 하는건 좋긴 한데 알람 때문에 너무 힘드네요. 메시지, 이메일.. 알람 끄기 설정하면 언젠지 모르게 다시 좀비같이 켜져있고.. 몇번짼지.. 지겹네요. 이런 좀비같은 알람 좀 제발 한 번 끄면 좀 제발 계속 꺼지게 좀 해주세요. | 수요 | 외부
+WZ-20261211-09 | 2026-12-11 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=19ca6419-45c0-4ce6-8c3f-57fe3e6c1357 | [Android ★5 v26.50.0] 탄력과 피부결이 좋아진거 같아요 | 수요 | 외부
