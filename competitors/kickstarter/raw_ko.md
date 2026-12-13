@@ -215,3 +215,8 @@
 | KS-20261211-01 | 2026-12-09 | 수요 | 외부 | [iOS ★4 v5.38.0] 쓸 만하다 — 내 목록에서 하트를 지울 때마다 후원한 목록에서도 같이 지워진다.. 고쳐 주세요 | [링크](https://apps.apple.com/us/app/id596961532?see-all=reviews) |
 | KS-20261211-02 | 2026-12-09 | 수요 | 외부 | [iOS ★5 v5.38.0] 멋진 앱 — Kickstand 최고! 정말 좋다. 소통, 라이드 체크인, 일정 잡기가 훨씬 쉬워진다. | [링크](https://apps.apple.com/us/app/id596961532?see-all=reviews) |
 | KS-20261211-03 | 2026-12-10 | 수요 | 외부 | [Android ★5 v3.36.2] 좋은 것을 가장 먼저 손에 넣으세요! | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=2dcd2346-9e85-446a-b4ce-3d1d51990e72) |
+| KS-20261213-01 | 2026-12-12 | 수요 | 외부 | [Android ★1 v3.44.1] 사기다. BLUHUB 플레이어를 후원했는데 받지 못했고, 비싼 배송비까지 냈다. 사기당했다. 다시는 안 쓴다. 사기 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=cd02b5e5-a0a3-4d56-8405-9038d4568612) |
+| KS-20261213-02 | 2026-12-12 | 수요 | 외부 | [Android ★4 v3.44.1] 좋다 👍 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=261568f6-7ce5-466e-95d9-5fd50979bc25) |
+| KS-20261213-03 | 2026-12-12 | 수요 | 외부 | [Android ★3 v3.44.1] 킥스타터 프로젝트는 대체로 재미있고 별 5개를 줄 만도 하다. 하지만 Pledgebox의 관세·세금·배송비가 대개… | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=4ff70e1c-d2ba-4a10-ba95-1414ad8e4ee4) |
+| KS-20261213-04 | 2026-12-12 | 수요 | 외부 | [Android ★1 v3.44.1] 돈 잃지 않게 조심하세요. 후원하지 마세요. 회사들이 돈만 받고 산 제품은 보내 주지 않아요!!… | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=c16b398d-fda1-4ef4-965e-b9fd5b42d3be) |
+| KS-20261213-05 | 2026-12-12 | 수요 | 외부 | [Android ★5 v3.43.0] 최고예요 🥰🥰 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=c23c586e-edef-468f-8d5e-6a8faadd162f) |

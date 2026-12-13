@@ -401,3 +401,12 @@ WZ-20261211-06 | 2026-12-08 | https://play.google.com/store/apps/details?id=com.
 WZ-20261211-07 | 2026-12-10 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=cffdc3ff-119c-4d35-b278-2f23fb8bfb9d | [Android ★1 v-] 아 짜증나~ 1년 됬나 전에 펀딩하던거 20~30만짜리였는데.. 공홈에서 떨이로 10만원 이하인 만원대 판매중 ㅋㅋㅋ 무려 거진 70프로 세일 ㅋㅋㅋㅋㅋㅋㅋㅋ 그닥 효능도 그럭저럭인데 평범한대 하.. | 수요 | 외부
 WZ-20261211-08 | 2026-12-11 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=c123b086-c0a9-4533-b3a2-b768cfe7d4b5 | [Android ★1 v-] 와디즈로 펀딩 하는건 좋긴 한데 알람 때문에 너무 힘드네요. 메시지, 이메일.. 알람 끄기 설정하면 언젠지 모르게 다시 좀비같이 켜져있고.. 몇번짼지.. 지겹네요. 이런 좀비같은 알람 좀 제발 한 번 끄면 좀 제발 계속 꺼지게 좀 해주세요. | 수요 | 외부
 WZ-20261211-09 | 2026-12-11 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=19ca6419-45c0-4ce6-8c3f-57fe3e6c1357 | [Android ★5 v26.50.0] 탄력과 피부결이 좋아진거 같아요 | 수요 | 외부
+WZ-20261213-01 | 2026-12-13 | https://www.wadiz.io/web/maker/makercenter/board/event/395 | [기획전] 2월 진행 기획전 참여 메이커 모집 — 상반기의 하이라이트, 가장 크게 빛날 축제 2026.12.14 ~ 2027.01.31 (기획전·혜택 목록 신규, 이전 최고 393) | 공급 | 공식
+WZ-20261213-02 | 2026-12-13 | https://www.wadiz.io/web/maker/makercenter/board/event/395 | <와디즈 펀딩 페스티벌> 기획전 · 기획전 진행: 2027. 2. 1(월) – 2. 21(일), 21일간 | 공급 | 공식
+WZ-20261213-03 | 2026-12-13 | https://www.wadiz.io/web/maker/makercenter/board/event/395 | 와디즈가 100% 부담하는 펀딩 페스티벌 데일리 랜덤 쿠폰 (5만 원 이상 3,000원 / 8만 원 이상 5,000원 / 10만 원 이상 7,000원) | 수요 | 공식
+WZ-20261213-04 | 2026-12-13 | https://www.wadiz.io/web/maker/makercenter/board/event/395 | *우대 조건: 메이커클럽 메이커의 프로젝트는 우선 선정돼요. | 정책 | 공식
+WZ-20261213-05 | 2026-12-13 | https://www.wadiz.io/web/maker/makercenter/menu/20 | 기획전·혜택 board/event/262([프로모션] 퀵계좌이체로 비즈머니 충전 시, 0.3% 즉시 할인 혜택)가 목록(전체 15건)에서 사라짐(상세 페이지는 200). 2026-12-12 목록 15건에 포함 | 공급 | 관찰
+WZ-20261213-06 | 2026-12-13 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에 나타남: 3 Heater (2026-12-12 목록에 없음. 1번 칸 비어 나옴) | 수요 | 관찰
+WZ-20261213-07 | 2026-12-13 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에서 사라짐: Keyboard (2026-12-12 목록 2번에 포함). Humidifier 2번 | 수요 | 관찰
+WZ-20261213-08 | 2026-12-10 | https://apps.apple.com/kr/app/id1107828621?see-all=reviews | [iOS ★5 v26.50.0] 간편한.결재 — 상세한 설명. 간편 결재. 너무 좋습니다. | 수요 | 외부
+WZ-20261213-09 | 2026-12-12 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=18eba666-9e0f-4587-acc1-4f3a3f63355e | [Android ★5 v26.50.0] 선택 편하다 | 수요 | 외부

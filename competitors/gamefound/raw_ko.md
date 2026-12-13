@@ -120,3 +120,4 @@
 | GF-20261210-02 | 2026-12-10 | 수요 | 관찰 | 블로그 페이지 맨 위 알림 띠가 바뀜: "렉사르와 미샤 프리미엄 스태추 — 전설적인 야수 조련사와 충직한 동료를 정교하게 재현. 사전 주문" (링크에 ref=banner_project-advert_rexxar-misha-premium-statue). 2026-12-09에는 '더 위쳐: 노 맨스 랜드' 알림이었음 | [링크](https://gamefound.com/en/blog) |
 | GF-20261211-01 | 2026-12-11 | 수요 | 관찰 | 블로그 페이지 맨 위 알림 띠가 바뀜: "환영합니다, 스카운드럴즈! 에버셰이드 세계 최고의 강도 작전을 펼칠 시간! 지금 후원하기" (링크에 ref=banner_project-advert_scoundrels). 2026-12-10에는 렉사르와 미샤 프리미엄 스태추 | [링크](https://gamefound.com/en/blog) |
 | GF-20261212-01 | 2026-12-12 | 수요 | 관찰 | 블로그 페이지 맨 위 알림 띠가 바뀜: "클랜 키퍼스: 흩어진 이들을 모아라 — 9개 클랜, 1~4인용 빠른 대결. 출시일 소식을 받으려면 팔로우하세요! 팔로우" (링크에 ref=banner_project-advert_clankeepers). 2026-12-11에는 스카운드럴즈 | [링크](https://gamefound.com/en/blog) |
+| GF-20261213-01 | 2026-12-13 | 수요 | 관찰 | 블로그 페이지 맨 위 알림 띠가 바뀜: "어서 오세요, 스카운드럴즈! 에버셰이드 세계 최고의 강도 작전에 나설 시간입니다!" (링크에 ref=banner_project-advert_scoundrels). 2026-12-12에는 클랜 키퍼스 | [링크](https://gamefound.com/en/blog) |
