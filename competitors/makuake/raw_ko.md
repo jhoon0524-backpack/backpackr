@@ -167,3 +167,8 @@
 | MK-20261211-02 | 2026-12-11 | 공급 | 공식 | (마쿠아케 매거진 신착 기사) Makuake News 【곧 시작】진짜로 부풀고, 진짜로 잰다. 그 'HUAWEI'에서 차세대 웨어러블 혈압계가 새로 등장! 2026/12/11 | [링크](https://magazine.makuake.com/articles/huawei_watch_d3) |
 | MK-20261211-03 | 2026-12-11 | 공급 | 관찰 | 프로젝트 종료 후 서포터(후원자)의 배송지 정보(주소) CSV는 어떻게 다운로드하나요? (도움말 문서 수정 2026-12-11T06:50:35Z) | [링크](https://mkhelp.makuake.com/hc/ja/articles/13793902630169) |
 | MK-20261211-04 | 2026-12-04 | 수요 | 관찰 | 구글플레이 com.ca_crowdfunding.makuake_android 스토어 버전 표기 4.9.5 (기존 확인 4.9.4). 업데이트일은 2026/12/04 그대로. 릴리즈노트 미표기 | [링크](https://play.google.com/store/apps/details?id=com.ca_crowdfunding.makuake_android) |
+| MK-20261214-01 | 2026-12-14 | 공급 | 공식 | (마쿠아케 매거진 신착 기사) Makuake News 【곧 시작】그 마쓰야(松屋)가 진심으로 개발한 '흑모 와규 덮밥×반코야키 머그 뚝배기' 별미! 전자레인지로 최고의 한 그릇을 2026/12/14 | [링크](https://magazine.makuake.com/articles/matsuya) |
+| MK-20261214-02 | 2026-12-14 | 공급 | 공식 | (마쿠아케 매거진 신착 기사) Makuake News 【곧 시작】가네코 다다시 씨가 감수, 입기만 해도 바른 자세! 진화한 복압 서포터 'S帯 EXPAND'가 새로 등장 2026/12/14 | [링크](https://magazine.makuake.com/articles/sobi-expand) |
+| MK-20261214-03 | 2026-12-14 | 공급 | 공식 | (마쿠아케 매거진 특집 기사) 계절 고민, Makuake로 해결! ~추워서 잠 못 드는 밤 편~ 2026/12/14 | [링크](https://magazine.makuake.com/articles/makuake-cold-night) |
+| MK-20261214-04 | 2026-12-14 | 수요 | 관찰 | 앱스토어 버전 4.9.6 (2026-12-14T05:59Z 배포) 업데이트 내용: "・가벼운 수정을 했습니다." (기존 확인 4.9.5) | [링크](https://apps.apple.com/jp/app/id1274816320) |
+| MK-20261211-05 | 2026-12-11 | 수요 | 관찰 | 구글플레이 com.ca_crowdfunding.makuake_android 스토어 업데이트일 표기 2026/12/11 (기존 확인 2026/12/04). 버전 표기 4.9.5 그대로. '새로운 기능' 칸: "・가벼운 수정을 했습니다." | [링크](https://play.google.com/store/apps/details?id=com.ca_crowdfunding.makuake_android) |

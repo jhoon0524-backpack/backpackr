@@ -166,3 +166,8 @@ MK-20261211-01 | 2026-12-11 | https://magazine.makuake.com/articles/makuake-warm
 MK-20261211-02 | 2026-12-11 | https://magazine.makuake.com/articles/huawei_watch_d3 | Makuake News 【もうすぐ開始】本当に膨らむ、本当に測れる。あの「HUAWEI」から次世代ウェアラブル血圧計が新登場！ 2026/12/11 | 공급 | 공식
 MK-20261211-03 | 2026-12-11 | https://mkhelp.makuake.com/hc/ja/articles/13793902630169 | プロジェクト終了後、サポーターのお届け先情報（住所）のCSVはどのようにダウンロードできますか？ (도움말 문서 수정 2026-12-11T06:50:35Z) | 공급 | 관찰
 MK-20261211-04 | 2026-12-04 | https://play.google.com/store/apps/details?id=com.ca_crowdfunding.makuake_android | 구글플레이 com.ca_crowdfunding.makuake_android 스토어 버전 표기 4.9.5 (기존 확인 4.9.4). 업데이트일 2026/12/04 그대로. 릴리즈노트 미표기 | 수요 | 관찰
+MK-20261214-01 | 2026-12-14 | https://magazine.makuake.com/articles/matsuya | Makuake News 【もうすぐ開始】あの松屋が本気で開発した「黒毛和牛めし×萬古焼マグ土鍋」のごちそう！レンジで極上の一杯を 2026/12/14 | 공급 | 공식
+MK-20261214-02 | 2026-12-14 | https://magazine.makuake.com/articles/sobi-expand | Makuake News 【もうすぐ開始】兼子ただし氏が監修、着るだけで美姿勢！進化した腹圧サポーター「S帯 EXPAND」が新登場 2026/12/14 | 공급 | 공식
+MK-20261214-03 | 2026-12-14 | https://magazine.makuake.com/articles/makuake-cold-night | 特集 季節のお悩み、Makuakeで解決！〜寒くて眠れない夜編〜 2026/12/14 | 공급 | 공식
+MK-20261214-04 | 2026-12-14 | https://apps.apple.com/jp/app/id1274816320 | 앱스토어 버전 4.9.6 (2026-12-14T05:59Z 배포) アップデート: "・軽微な修正をしました。" (기존 확인 4.9.5) | 수요 | 관찰
+MK-20261211-05 | 2026-12-11 | https://play.google.com/store/apps/details?id=com.ca_crowdfunding.makuake_android | 구글플레이 com.ca_crowdfunding.makuake_android 스토어 업데이트일 표기 2026/12/11 (기존 확인 2026/12/04). 버전 표기 4.9.5 그대로. 新機能 칸: "・軽微な修正をしました。" | 수요 | 관찰
