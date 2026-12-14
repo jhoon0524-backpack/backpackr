@@ -410,3 +410,32 @@ WZ-20261213-06 | 2026-12-13 | https://www.wadiz.io/ | 메인 페이지 'Looking 
 WZ-20261213-07 | 2026-12-13 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에서 사라짐: Keyboard (2026-12-12 목록 2번에 포함). Humidifier 2번 | 수요 | 관찰
 WZ-20261213-08 | 2026-12-10 | https://apps.apple.com/kr/app/id1107828621?see-all=reviews | [iOS ★5 v26.50.0] 간편한.결재 — 상세한 설명. 간편 결재. 너무 좋습니다. | 수요 | 외부
 WZ-20261213-09 | 2026-12-12 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=18eba666-9e0f-4587-acc1-4f3a3f63355e | [Android ★5 v26.50.0] 선택 편하다 | 수요 | 외부
+WZ-20261214-01 | 2026-12-14 | https://www.wadiz.io/web/maker/makercenter/board/event/396 | [광고 프로모션] 🎁연말연시 디스플레이 광고 2+1 혜택 — 광고비 부담은 덜고, 클릭은 더 잘 나오는 연말 휴일 혜택 챙겨 가세요. 2026.12.11 ~ 2027.01.04 (기획전·혜택 목록 신규, 이전 최고 395) | 수익 | 공식
+WZ-20261214-02 | 2026-12-14 | https://www.wadiz.io/web/maker/makercenter/board/event/396 | 연말연시 디스플레이 광고 3일 구매 시 1일 무료 … 2026. 12. 25(금) – 2027. 01. 04(월) | 수익 | 공식
+WZ-20261214-03 | 2026-12-14 | https://www.wadiz.io/web/maker/makercenter/board/event/396 | 지난 연말연시 휴일, 디스플레이 광고 클릭률(CTR)이 평소 평일보다 눈에 띄게 높았어요. 펀딩 패키지 CTR +52% 멀티 보드 CTR +27% 멀티 콘텐츠 CTR +27% | 수익 | 공식
+WZ-20261214-04 | 2026-12-14 | https://www.wadiz.io/web/maker/makercenter/board/event/396 | ※ 2025.12.25~2026.1.4 휴일 6일 vs 2025.11.1~12.24 평일 CTR 비교, 와디즈 내부 데이터 기준이에요. | 수익 | 공식
+WZ-20261214-05 | 2026-12-14 | https://www.wadiz.io/web/maker/makercenter/board/event/396 | 휴일 단가는 평일보다 최대 25% 낮고 + 2+1 휴일 1일은 0원까지 | 수익 | 공식
+WZ-20261214-06 | 2026-12-14 | https://www.wadiz.io/web/maker/makercenter/board/event/396 | ● 무료 적용일 1일은 휴일 중 필수 선택 12/25(금)~12/27(일), 1/1(금)~1/3(일) 중 1일 | 수익 | 공식
+WZ-20261214-07 | 2026-12-14 | https://www.wadiz.io/web/maker/makercenter/board/event/396 | 상품 (1일) 평일 휴일 휴일 3일 집행 시 — 멀티 콘텐츠 40만원 30만원 90만 60만원 | 수익 | 공식
+WZ-20261214-08 | 2026-12-14 | https://www.wadiz.io/web/maker/makercenter/board/event/396 | 상품 (1일) 평일 휴일 휴일 3일 집행 시 — 멀티 보드 30만원 24만원 72만 48만원 | 수익 | 공식
+WZ-20261214-09 | 2026-12-14 | https://www.wadiz.io/web/maker/makercenter/board/event/396 | 상품 (1일) 평일 휴일 휴일 3일 집행 시 — 오픈예정 패키지 80만원 70만원 210만 140만원 | 수익 | 공식
+WZ-20261214-10 | 2026-12-14 | https://www.wadiz.io/web/maker/makercenter/board/event/396 | 상품 (1일) 평일 휴일 휴일 3일 집행 시 — 펀딩 패키지 40만원 30만원 90만 60만원 | 수익 | 공식
+WZ-20261214-11 | 2026-12-14 | https://www.wadiz.io/web/maker/makercenter/board/event/396 | ※ 메인 콘텐츠, 앱 메인 팝업은 프로모션 대상에서 제외됩니다. | 수익 | 공식
+WZ-20261214-12 | 2026-12-14 | https://www.wadiz.io/web/maker/makercenter/menu/20 | 기획전·혜택 board/event/327([광고 프로모션] 12월 한정｜카톡 푸시 광고 최저가, 2026.12.07 ~ 2026.12.31)가 목록(전체 15건)에서 사라짐(상세 페이지는 200, 진행중 표기). 2026-12-13 목록 15건에 포함 | 수익 | 관찰
+WZ-20261214-13 | 2026-12-14 | https://www.wadiz.io/web/maker/makercenter/menu/17 | 메이커센터 상단 띠 문구: 2027년 첫 기획전, 서포터의 한 해를 여는 첫 선택이 되어보세요. 2027 새해 준비 참여 메이커 모집 (~1/3) (2026-12-13 문구: 와디즈 기프트위크 참여 메이커 모집 (~12/21)) | 공급 | 관찰
+WZ-20261214-14 | 2026-12-14 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에 나타남: 2 Keyboard (2026-12-13 목록에 없음. 1번 칸 비어 나옴) | 수요 | 관찰
+WZ-20261214-15 | 2026-12-14 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에 나타남: 3 Bag (2026-12-13 목록에 없음) | 수요 | 관찰
+WZ-20261214-16 | 2026-12-14 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에서 사라짐: Humidifier (2026-12-13 목록 2번에 포함) | 수요 | 관찰
+WZ-20261214-17 | 2026-12-14 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에서 사라짐: Heater (2026-12-13 목록 3번에 포함) | 수요 | 관찰
+WZ-20261214-18 | 2026-12-14 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에 나타남: Silk Scarf (funding/430221, utm_campaign=261214_all__430221_global quickmenu) (2026-12-13 목록에 없음) | 공급 | 관찰
+WZ-20261214-19 | 2026-12-14 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에 나타남: Multi Bag (funding/432626, utm_campaign=261214_all__432626_global quickmenu) (2026-12-13 목록에 없음) | 공급 | 관찰
+WZ-20261214-20 | 2026-12-14 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에 나타남: Ring Mouse (funding/400291, utm_campaign=261214_all__400291_global quickmenu) (2026-12-13 목록에 없음) | 공급 | 관찰
+WZ-20261214-21 | 2026-12-14 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에서 사라짐: Danggi Bag (2026-12-13 목록에 포함, WZ-20261204-15에서 나타남) | 공급 | 관찰
+WZ-20261214-22 | 2026-12-14 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에서 사라짐: AI Doll (2026-12-13 목록에 포함, WZ-20261204-16에서 나타남) | 공급 | 관찰
+WZ-20261214-23 | 2026-12-14 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에서 사라짐: Pickring (2026-12-13 목록에 포함, WZ-20261204-17에서 나타남) | 공급 | 관찰
+WZ-20261214-24 | 2026-12-14 | https://www.wadiz.io/ | 메인 배너 목록에 나타남: Freedom to Roam Easy 4-Way Smart Cabin Bag (funding/432626, utm_campaign=261214_all__432626_globalmainhome, MKB_1676) (2026-12-13 배너 목록에 없음) | 공급 | 관찰
+WZ-20261214-25 | 2026-12-14 | https://www.wadiz.io/ | 메인 배너 목록에 나타남: Stand Users Must-Have Control With 1 Finger (funding/400291, utm_campaign=261214_all__400291_globalmainhome, MKB_1676) (2026-12-13 배너 목록에 없음) | 공급 | 관찰
+WZ-20261214-26 | 2026-12-14 | https://www.wadiz.io/ | 메인 배너 목록에 나타남: Patterns Like Light Silk for Everyday Wear (funding/430221, utm_campaign=261214_all__430221_globalmainhome, MKB_1676) (2026-12-13 배너 목록에 없음) | 공급 | 관찰
+WZ-20261214-27 | 2026-12-14 | https://www.wadiz.io/ | 메인 배너 목록에서 사라짐: Speaks 60+ Languages (2026-12-13 배너 목록에 포함) | 공급 | 관찰
+WZ-20261214-28 | 2026-12-14 | https://www.wadiz.io/ | 메인 배너 목록에서 사라짐: Never Lose Your Picks (2026-12-13 배너 목록에 포함) | 공급 | 관찰
+WZ-20261214-29 | 2026-12-14 | https://www.wadiz.io/ | 메인 배너 목록에서 사라짐: 5,000-Year Korean Craft Traditional Hanbok Bag (2026-12-13 배너 목록에 포함) | 공급 | 관찰
