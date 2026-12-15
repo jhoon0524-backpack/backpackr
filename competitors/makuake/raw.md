@@ -171,3 +171,6 @@ MK-20261214-02 | 2026-12-14 | https://magazine.makuake.com/articles/sobi-expand 
 MK-20261214-03 | 2026-12-14 | https://magazine.makuake.com/articles/makuake-cold-night | 特集 季節のお悩み、Makuakeで解決！〜寒くて眠れない夜編〜 2026/12/14 | 공급 | 공식
 MK-20261214-04 | 2026-12-14 | https://apps.apple.com/jp/app/id1274816320 | 앱스토어 버전 4.9.6 (2026-12-14T05:59Z 배포) アップデート: "・軽微な修正をしました。" (기존 확인 4.9.5) | 수요 | 관찰
 MK-20261211-05 | 2026-12-11 | https://play.google.com/store/apps/details?id=com.ca_crowdfunding.makuake_android | 구글플레이 com.ca_crowdfunding.makuake_android 스토어 업데이트일 표기 2026/12/11 (기존 확인 2026/12/04). 버전 표기 4.9.5 그대로. 新機能 칸: "・軽微な修正をしました。" | 수요 | 관찰
+MK-20261215-01 | 2026-12-15 | https://magazine.makuake.com/articles/ainotea2 | Makuake News 【もうすぐ開始】ワークスタイルが一変する「仕事特化型 AIノート」が誕生！国内シェアNo.1のAI音声認識を搭載 2026/12/15 | 공급 | 공식
+MK-20261215-02 | 2026-12-15 | https://magazine.makuake.com/articles/v01d_01 | Makuake News 【もうすぐ開始】“撮る楽しさ”をもう一度。写真確認用の画面を、あえて無くした「スケルトンカメラ」 2026/12/15 | 공급 | 공식
+MK-20261215-03 | 2026-12-15 | https://magazine.makuake.com/articles/ultimea_x100 | Makuake News 【もうすぐ開始】前後左右、そして頭上まで。9.2.6chの立体音響で音に包まれる「本格ホームシアター」 2026/12/15 | 공급 | 공식

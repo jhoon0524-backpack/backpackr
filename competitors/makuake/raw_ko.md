@@ -172,3 +172,6 @@
 | MK-20261214-03 | 2026-12-14 | 공급 | 공식 | (마쿠아케 매거진 특집 기사) 계절 고민, Makuake로 해결! ~추워서 잠 못 드는 밤 편~ 2026/12/14 | [링크](https://magazine.makuake.com/articles/makuake-cold-night) |
 | MK-20261214-04 | 2026-12-14 | 수요 | 관찰 | 앱스토어 버전 4.9.6 (2026-12-14T05:59Z 배포) 업데이트 내용: "・가벼운 수정을 했습니다." (기존 확인 4.9.5) | [링크](https://apps.apple.com/jp/app/id1274816320) |
 | MK-20261211-05 | 2026-12-11 | 수요 | 관찰 | 구글플레이 com.ca_crowdfunding.makuake_android 스토어 업데이트일 표기 2026/12/11 (기존 확인 2026/12/04). 버전 표기 4.9.5 그대로. '새로운 기능' 칸: "・가벼운 수정을 했습니다." | [링크](https://play.google.com/store/apps/details?id=com.ca_crowdfunding.makuake_android) |
+| MK-20261215-01 | 2026-12-15 | 공급 | 공식 | (마쿠아케 매거진 뉴스) 【곧 시작】 업무 방식이 확 바뀌는 '업무 특화형 AI 노트' 탄생! 국내 점유율 No.1 AI 음성 인식 탑재 2026/12/15 | [링크](https://magazine.makuake.com/articles/ainotea2) |
+| MK-20261215-02 | 2026-12-15 | 공급 | 공식 | (마쿠아케 매거진 뉴스) 【곧 시작】 '찍는 즐거움'을 다시 한번. 사진 확인용 화면을 일부러 없앤 '스켈레톤 카메라' 2026/12/15 | [링크](https://magazine.makuake.com/articles/v01d_01) |
+| MK-20261215-03 | 2026-12-15 | 공급 | 공식 | (마쿠아케 매거진 뉴스) 【곧 시작】 앞뒤 좌우, 그리고 머리 위까지. 9.2.6ch 입체 음향으로 소리에 감싸이는 '본격 홈시어터' 2026/12/15 | [링크](https://magazine.makuake.com/articles/ultimea_x100) |
