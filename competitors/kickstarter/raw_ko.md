@@ -226,3 +226,13 @@
 | KS-20261214-04 | 2026-12-14 | 공급 | 공식 | Shopify에 추가한 배송 추적 정보는 킥스타터로 다시 동기화될 수 있다. | [링크](https://updates.kickstarter.com/what-the-new-kickstarter-shopify-integration-means-for-fulfillment/) |
 | KS-20261214-05 | 2026-12-14 | 정책 | 공식 | 킥스타터는 주문이 전송을 위해 잠기기 전에, 최종 주소 변경을 위한 48시간의 사전 안내 기간을 제공한다. | [링크](https://updates.kickstarter.com/what-the-new-kickstarter-shopify-integration-means-for-fulfillment/) |
 | KS-20261214-06 | 2026-12-14 | 수요 | 공식 | 앱스토어 버전 5.39.0 (2026-12-14). 기존 확인 5.38.0. 릴리즈노트: "이번 릴리스에는 버그 수정, 내부 업그레이드, 그 밖의 사용 경험 업데이트가 포함되어 있습니다." | [링크](https://apps.apple.com/us/app/id596961532) |
+| KS-20261215-01 | 2026-12-15 | 수요 | 공식 | XGIMI가 XGIMI AURA 3 시리즈로 킥스타터에 돌아와 12,000명 이상의 후원자에게서 3,100만 달러 이상을 모으며 2026년 킥스타터 최대 프로젝트가 되었다. | [링크](https://updates.kickstarter.com/a-year-in-review-what-we-made-possible-on-kickstarter-in-2026/) |
+| KS-20261215-02 | 2026-12-15 | 공급 | 공식 | 데스크톱 CNC 기계 ToolDance X1은 2,100만 달러 이상을 모았다. | [링크](https://updates.kickstarter.com/a-year-in-review-what-we-made-possible-on-kickstarter-in-2026/) |
+| KS-20261215-03 | 2026-12-15 | 공급 | 공식 | 사이버펑크 공식 트레이딩 카드 게임은 50,000명 이상의 후원자에게서 2,800만 달러 이상을 모았다. | [링크](https://updates.kickstarter.com/a-year-in-review-what-we-made-possible-on-kickstarter-in-2026/) |
+| KS-20261215-04 | 2026-12-15 | 공급 | 공식 | 펠리시아 데이가 커뮤니티로 돌아와 시작한 캠페인(The Guild)이 역대 가장 많은 크라우드펀딩을 받은 영화가 되었다. | [링크](https://updates.kickstarter.com/a-year-in-review-what-we-made-possible-on-kickstarter-in-2026/) |
+| KS-20261215-05 | 2026-12-15 | 공급 | 공식 | Legends of Avantris는 Neon Odyssey로 1,600만 달러 이상을 모았다. | [링크](https://updates.kickstarter.com/a-year-in-review-what-we-made-possible-on-kickstarter-in-2026/) |
+| KS-20261215-06 | 2026-12-15 | 공급 | 공식 | 크리에이티브 스코틀랜드와의 파트너십을 갱신해, 스코틀랜드 기반 창작자를 위한 국가 복권 기금 67,500파운드를 추가로 마련했다. | [링크](https://updates.kickstarter.com/a-year-in-review-what-we-made-possible-on-kickstarter-in-2026/) |
+| KS-20261215-07 | 2026-12-15 | 공급 | 공식 | 올해 킥스타터 전반에 걸쳐 60개 이상의 새 기능과 개선 사항을 출시했다. | [링크](https://updates.kickstarter.com/a-year-in-review-what-we-made-possible-on-kickstarter-in-2026/) |
+| KS-20261215-08 | 2026-12-15 | 공급 | 공식 | 창작자와 후원자가 제품 개선 내용을 확인할 수 있는 전용 공간 '킥스타터 릴리즈 노트 허브'를 새로 열었다. | [링크](https://updates.kickstarter.com/a-year-in-review-what-we-made-possible-on-kickstarter-in-2026/) |
+| KS-20261215-09 | 2026-12-15 | 수요 | 공식 | 올해 킥스타터 모바일 앱에 '디스커버리 모드'를 도입해, 후원자가 영상 중심의 더 몰입감 있는 방식으로 관심 가는 프로젝트를 둘러볼 수 있게 했다. | [링크](https://updates.kickstarter.com/a-year-in-review-what-we-made-possible-on-kickstarter-in-2026/) |
+| KS-20261215-10 | 2026-12-14 | 수요 | 외부 | [Android ★3 v3.44.1] 좀 불안정해요 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=9d5a94c2-1931-4adf-a53b-11db564fb881) |
