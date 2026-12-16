@@ -236,3 +236,5 @@
 | KS-20261215-08 | 2026-12-15 | 공급 | 공식 | 창작자와 후원자가 제품 개선 내용을 확인할 수 있는 전용 공간 '킥스타터 릴리즈 노트 허브'를 새로 열었다. | [링크](https://updates.kickstarter.com/a-year-in-review-what-we-made-possible-on-kickstarter-in-2026/) |
 | KS-20261215-09 | 2026-12-15 | 수요 | 공식 | 올해 킥스타터 모바일 앱에 '디스커버리 모드'를 도입해, 후원자가 영상 중심의 더 몰입감 있는 방식으로 관심 가는 프로젝트를 둘러볼 수 있게 했다. | [링크](https://updates.kickstarter.com/a-year-in-review-what-we-made-possible-on-kickstarter-in-2026/) |
 | KS-20261215-10 | 2026-12-14 | 수요 | 외부 | [Android ★3 v3.44.1] 좀 불안정해요 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=9d5a94c2-1931-4adf-a53b-11db564fb881) |
+| KS-20261216-01 | 2026-12-14 | 수요 | 외부 | [iOS ★2 v5.38.0] 버그투성이에 설계도 엉망 — 킥스타터 직원 중에 자기네 앱을 써 본 사람이 있나요? 이렇게 형편없다니 부끄러워해야 합니다. | [링크](https://apps.apple.com/us/app/id596961532?see-all=reviews) |
+| KS-20261216-02 | 2026-12-15 | 수요 | 외부 | [Android ★1 v3.44.1] 새 휴대폰에서 앱 로그인이 안 돼요 — 앱에서 코드를 받으라고 나옵니다 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=a27246d5-cef1-4c0d-a628-6a5093709e89) |
