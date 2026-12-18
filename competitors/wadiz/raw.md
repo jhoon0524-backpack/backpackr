@@ -566,3 +566,8 @@ WZ-20261217-13 | 2026-12-17 | https://www.wadiz.io/ | 메인 페이지 'Looking 
 WZ-20261217-14 | 2026-12-17 | https://play.google.com/store/apps/details?id=com.markmount.wadiz | 구글플레이 버전 표기 26.50.0 → 26.51.0 (업데이트 날짜 표기 2026. 12. 15. 그대로). 릴리즈노트 필드 없음 | 공급 | 관찰
 WZ-20261217-15 | 2026-12-15 | https://apps.apple.com/kr/app/id1107828621?see-all=reviews | [iOS ★1 v26.51.0] 앱 — 접속 안됨 | 수요 | 외부
 WZ-20261217-16 | 2026-12-16 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=df7176ec-63bd-46b1-af64-b7f60a3900d0 | [Android ★5 v26.50.0] 함께 그려보아요~^^ | 수요 | 외부
+WZ-20261219-01 | 2026-12-18 | https://www.wadiz.io/web/maker/makercenter/board/basic/1767 | [보안 안내] 와디즈로 위장한 악성 링크에 주의해 주세요 — 최근 와디즈 프로젝트 댓글 및 1:1 문의를 통해 와디즈 공식 주소로 위장한 악성 링크가 유포되고 있습니다. (메이커센터 공지 신규 board/basic/1767, 2026.12.18) | 정책 | 공식
+WZ-20261219-02 | 2026-12-18 | https://www.wadiz.io/web/maker/makercenter/board/basic/1767 | 와디즈에 로그인한 상태에서 해당 링크에 접속할 경우, 별도의 정보를 입력하지 않아도 계정 정보가 외부로 유출될 수 있습니다. | 정책 | 공식
+WZ-20261219-03 | 2026-12-18 | https://www.wadiz.io/web/maker/makercenter/board/basic/1767 | wdz로 시작하는 무작위 문자열의 닉네임으로 작성된 댓글이나 문의에 포함된 링크 | 정책 | 공식
+WZ-20261219-04 | 2026-12-19 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에 나타남: 3 Keyboard (2026-12-17 목록에 없음) | 수요 | 관찰
+WZ-20261219-05 | 2026-12-19 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에서 사라짐: Bag (2026-12-17 목록 1번에 포함) | 수요 | 관찰
