@@ -571,3 +571,5 @@ WZ-20261219-02 | 2026-12-18 | https://www.wadiz.io/web/maker/makercenter/board/b
 WZ-20261219-03 | 2026-12-18 | https://www.wadiz.io/web/maker/makercenter/board/basic/1767 | wdz로 시작하는 무작위 문자열의 닉네임으로 작성된 댓글이나 문의에 포함된 링크 | 정책 | 공식
 WZ-20261219-04 | 2026-12-19 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에 나타남: 3 Keyboard (2026-12-17 목록에 없음) | 수요 | 관찰
 WZ-20261219-05 | 2026-12-19 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에서 사라짐: Bag (2026-12-17 목록 1번에 포함) | 수요 | 관찰
+WZ-20261220-01 | 2026-12-18 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=fc53c96f-a8aa-4805-85e5-19252609a72a | [Android ★5 v26.51.0] 우수한 품질에 저렴한 가격에이 짱입니다 | 수요 | 외부
+WZ-20261220-02 | 2026-12-18 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=9c7f23c0-025e-475e-be66-f99222c10e1d | [Android ★5 v26.51.0] 좋은정보를 미리 알수있어서 좋아요 | 수요 | 외부
