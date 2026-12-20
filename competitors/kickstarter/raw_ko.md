@@ -250,3 +250,4 @@
 | KS-20261217-10 | 2026-12-16 | 수요 | 외부 | [Android ★5 v3.43.0] 받기만 하면 최고예요. | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=1b8da81b-3b18-4ab8-b1c5-d1c27c1149a0) |
 | KS-20261219-01 | 2026-12-19 | 조직 | 관찰 | 채용 공고 5238069007(세무 담당 디렉터, Director, Tax)이 채용 목록에서 사라졌다(전체 4건, 공고 주소는 "Job not found" 404). 2026-12-17 목록: 5238069007, 5279194007, 5281921007, 5281984007, 5301988007 | [링크](https://job-boards.greenhouse.io/kickstarter/jobs/5238069007) |
 | KS-20261220-01 | 2026-12-18 | 수요 | 외부 | [Android ★1 v3.44.1] 위에서부터 아래까지 사기꾼들. 킥스타터는 돈을 구걸하는 사람들을 분명히 보호한다. 이른바 킥스타터 회사라는 곳이… | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=4d8d3d2d-973b-455f-917b-ce5db7bc27bf) |
+| KS-20261221-01 | 2026-12-19 | 수요 | 외부 | [Android ★5 v3.44.1] 미래의 아무 때나 나 자신에게 멋진 선물을 보내는 좋은 방법. | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=19b2822d-fd99-4acc-b8e1-add145e64be1) |

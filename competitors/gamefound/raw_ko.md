@@ -128,3 +128,4 @@
 | GF-20261216-01 | 2026-12-16 | 수요 | 관찰 | 블로그 페이지 맨 위 알림 띠가 바뀜: "아나테마가 다가왔다! 교단을 이끌고, 세상을 타락시키고, 새로운 공포를 풀어놓으세요. 지금 후원하기" (링크에 ref=banner_project-advert_dark-blood-anathema). 2026-12-15에는 캐롤링 챌린지 | [링크](https://gamefound.com/en/blog) |
 | GF-20261217-01 | 2026-12-17 | 수요 | 관찰 | 블로그 페이지 맨 위 알림 띠가 바뀜: "더 위쳐: 노 맨스 랜드 — 한정 시리 미니어처를 받으세요. 사전 주문" (링크에 ref=banner_project-advert_the-witcher-no-mans-land). 2026-12-16에는 '아나테마가 다가왔다!' | [링크](https://gamefound.com/en/blog) |
 | GF-20261220-01 | 2026-12-20 | 수요 | 관찰 | 블로그 페이지 맨 위 알림 띠가 바뀜: "환영합니다, 스카운드럴즈! 에버셰이드 세계 최대의 강도 작전을 벌일 시간! 지금 후원하기" (링크에 ref=banner_project-advert_scoundrels). 2026-12-19에는 '더 위쳐: 노 맨스 랜드' | [링크](https://gamefound.com/en/blog) |
+| GF-20261221-01 | 2026-12-21 | 수요 | 관찰 | 블로그 페이지 맨 위 알림 띠가 바뀜: "더 위쳐: 노 맨스 랜드 — 한정 시리 미니어처를 받으세요. 사전 주문" (링크에 ref=banner_project-advert_the-witcher-no-mans-land). 2026-12-20에는 '환영합니다, 스카운드럴즈!' | [링크](https://gamefound.com/en/blog) |
