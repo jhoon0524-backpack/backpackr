@@ -573,3 +573,23 @@ WZ-20261219-04 | 2026-12-19 | https://www.wadiz.io/ | 메인 페이지 'Looking 
 WZ-20261219-05 | 2026-12-19 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에서 사라짐: Bag (2026-12-17 목록 1번에 포함) | 수요 | 관찰
 WZ-20261220-01 | 2026-12-18 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=fc53c96f-a8aa-4805-85e5-19252609a72a | [Android ★5 v26.51.0] 우수한 품질에 저렴한 가격에이 짱입니다 | 수요 | 외부
 WZ-20261220-02 | 2026-12-18 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=9c7f23c0-025e-475e-be66-f99222c10e1d | [Android ★5 v26.51.0] 좋은정보를 미리 알수있어서 좋아요 | 수요 | 외부
+WZ-20261222-01 | 2026-12-21 | https://helpcenter.wadiz.io/hc/ko/articles/65591279337241 | [와디즈] 투명성 보고서 Vol.27 (도움말 문서 신규 2026-12-20T07:26Z 생성, 2026-12-21T03:50Z 수정). 발행 일자 2026. 12. 21, 대상 기간 12.06 — 12.19 | 정책 | 관찰
+WZ-20261222-02 | 2026-12-21 | https://helpcenter.wadiz.io/hc/ko/articles/65591279337241 | [사례 1] 확인 결과 메이커가 약속한 일정을 지키지 못한 프로젝트가 있었고, 서포터분들께 양해를 구한 뒤 결제금을 환불해 드렸습니다. 해당 프로젝트는 취소 처리했습니다. | 정책 | 공식
+WZ-20261222-03 | 2026-12-21 | https://helpcenter.wadiz.io/hc/ko/articles/65591279337241 | [사례 2] 트러스트팀은 AI 모니터링의 점검 범위를 특허 관련 내용까지 넓혔습니다. … 앞으로는 프로젝트에 소개된 특허 표기가 확인되면 모니터링 피드백 결과에 담겨 메이커에게 전달됩니다. | 정책 | 공식
+WZ-20261222-04 | 2026-12-22 | https://www.wadiz.io/web/maker/makercenter/menu/20 | 기획전·혜택 board/event/386([기획전/모집연장] 와디즈 어워즈 2026 기획전 참여 메이커 모집 (~12/21))이 목록(전체 15건)에서 사라짐(상세 페이지 200, 종료 표기). 2026-12-21 목록 15건에 포함 | 공급 | 관찰
+WZ-20261222-05 | 2026-12-22 | https://www.wadiz.io/web/maker/makercenter/menu/20 | 기획전·혜택 board/event/382([기획전/특별연장] 와디즈 기프트위크 기획전 참여 메이커 모집 (~12/21))이 목록(전체 15건)에서 사라짐(상세 페이지 200, 종료 표기). 2026-12-21 목록 15건에 포함 | 공급 | 관찰
+WZ-20261222-06 | 2026-12-22 | https://www.wadiz.io/web/maker/makercenter/board/event/262 | 기획전·혜택 board/event/262([프로모션] 퀵계좌이체로 비즈머니 충전 시, 0.3% 즉시 할인 혜택, 2026.01.01 ~ 2026.12.31)이 목록(전체 15건)에 다시 나타남. 2026-12-13~21 목록에 없음 | 공급 | 관찰
+WZ-20261222-07 | 2026-12-22 | https://www.wadiz.io/web/maker/makercenter/board/event/338 | 기획전·혜택 board/event/338([프로모션] 글로벌 제로패스 프로모션, 2026.04.01 ~ 2027.06.30)이 목록(전체 15건)에 다시 나타남. 2026-12-17~21 목록에 없음 | 수익 | 관찰
+WZ-20261222-08 | 2026-12-22 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에 나타남: Wood Band (funding/424079, utm_campaign=261221_all__424079_global quickmenu) (2026-12-21 목록에 없음) | 공급 | 관찰
+WZ-20261222-09 | 2026-12-22 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에 나타남: Keycap Bomb (funding/434240, utm_campaign=261221_all__434240_global quickmenu) (2026-12-21 목록에 없음) | 공급 | 관찰
+WZ-20261222-10 | 2026-12-22 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에 나타남: Forged Shear (funding/422136, utm_campaign=261221_all__422136_global quickmenu) (2026-12-21 목록에 없음) | 공급 | 관찰
+WZ-20261222-11 | 2026-12-22 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에서 사라짐: Silk Scarf (2026-12-21 목록에 포함) | 공급 | 관찰
+WZ-20261222-12 | 2026-12-22 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에서 사라짐: Multi Bag (2026-12-21 목록에 포함) | 공급 | 관찰
+WZ-20261222-13 | 2026-12-22 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에서 사라짐: Ring Mouse (2026-12-21 목록에 포함) | 공급 | 관찰
+WZ-20261222-14 | 2026-12-22 | https://www.wadiz.io/ | 메인 배너 목록에 나타남: Eastern Sacred Wood Rare Sandalwood Piece (funding/424079, utm_campaign=261221_all__424079_globalmainhome, MKB_1681) (2026-12-21 배너 목록에 없음) | 공급 | 관찰
+WZ-20261222-15 | 2026-12-22 | https://www.wadiz.io/ | 메인 배너 목록에 나타남: 3D Keycap Keychain Meet the Key-Grenade (funding/434240, utm_campaign=261221_all__434240_globalmainhome, MKB_1681) (2026-12-21 배너 목록에 없음) | 공급 | 관찰
+WZ-20261222-16 | 2026-12-22 | https://www.wadiz.io/ | 메인 배너 목록에 나타남: 6,000-Ton Forged Shears German Steel Knife Set (funding/422136, utm_campaign=261221_all__422136_globalmainhome, MKB_1681) (2026-12-21 배너 목록에 없음) | 공급 | 관찰
+WZ-20261222-17 | 2026-12-22 | https://www.wadiz.io/ | 메인 배너 목록에서 사라짐: Freedom to Roam Easy 4-Way Smart Cabin Bag (2026-12-21 배너 목록에 포함) | 공급 | 관찰
+WZ-20261222-18 | 2026-12-22 | https://www.wadiz.io/ | 메인 배너 목록에서 사라짐: Stand Users Must-Have Control With 1 Finger (2026-12-21 배너 목록에 포함) | 공급 | 관찰
+WZ-20261222-19 | 2026-12-22 | https://www.wadiz.io/ | 메인 배너 목록에서 사라짐: Patterns Like Light Silk for Everyday Wear (2026-12-21 배너 목록에 포함) | 공급 | 관찰
+WZ-20261222-20 | 2026-12-20 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=16f8c451-9e9f-41a8-a777-244500b85491 | [Android ★5 v26.51.0] 좋은 품질에 좋은 제품을 볼수있어 너무 좋습니다 | 수요 | 외부
