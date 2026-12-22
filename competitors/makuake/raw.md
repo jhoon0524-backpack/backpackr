@@ -211,3 +211,5 @@ MK-20261217-16 | 2026-12-17 | https://mkhelp.makuake.com/hc/ja/articles/13793902
 MK-20261219-01 | 2026-12-18 | https://www.makuake.co.jp/ir/ | Timely disclosure: Matters Concerning Controlling Shareholders, Etc. (December 18, 2026, PDF 136KB) | 조직 | 공식
 MK-20261222-01 | 2026-12-21 | https://magazine.makuake.com/articles/zero-carbongrill | Makuake News 【もうすぐ開始】「次世代の焼肉カーボンプレート」が誕生！超少煙でヘルシーな“極上焼肉”を自宅で 2026/12/21 | 공급 | 공식
 MK-20261222-02 | 2026-12-21 | https://magazine.makuake.com/articles/sattomax_va | Makuake News 【もうすぐ開始】機能も中身も詰めて史上最薄の財布へ（※）。シリーズ歴代最高額「SATTO Max」に新モデルが誕生 2026/12/21 | 공급 | 공식
+MK-20261223-01 | 2026-12-22 | https://magazine.makuake.com/articles/newhangpack | Makuake News 【もうすぐ開始】吊るす布団収納！大人気の圧縮袋「HANG PACK」 がさらにタフに、さらに速く進化！ 2026/12/22 | 공급 | 공식
+MK-20261223-02 | 2026-12-22 | https://mkhelp.makuake.com/hc/ja/articles/13792084223897 | Makuakeカスタマーサポートの対応について (도움말 문서 수정 2026-12-22T04:02:36Z) | 정책 | 관찰

@@ -593,3 +593,4 @@ WZ-20261222-17 | 2026-12-22 | https://www.wadiz.io/ | 메인 배너 목록에서
 WZ-20261222-18 | 2026-12-22 | https://www.wadiz.io/ | 메인 배너 목록에서 사라짐: Stand Users Must-Have Control With 1 Finger (2026-12-21 배너 목록에 포함) | 공급 | 관찰
 WZ-20261222-19 | 2026-12-22 | https://www.wadiz.io/ | 메인 배너 목록에서 사라짐: Patterns Like Light Silk for Everyday Wear (2026-12-21 배너 목록에 포함) | 공급 | 관찰
 WZ-20261222-20 | 2026-12-20 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=16f8c451-9e9f-41a8-a777-244500b85491 | [Android ★5 v26.51.0] 좋은 품질에 좋은 제품을 볼수있어 너무 좋습니다 | 수요 | 외부
+WZ-20261223-01 | 2026-12-21 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=ce3eda0a-b4f4-429c-be36-b5dc1390597d | [Android ★5 v26.51.0] 한번써보고 좋아서 공구가떠서 또구입해요~ | 수요 | 외부
