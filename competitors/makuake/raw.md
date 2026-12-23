@@ -213,3 +213,4 @@ MK-20261222-01 | 2026-12-21 | https://magazine.makuake.com/articles/zero-carbong
 MK-20261222-02 | 2026-12-21 | https://magazine.makuake.com/articles/sattomax_va | Makuake News 【もうすぐ開始】機能も中身も詰めて史上最薄の財布へ（※）。シリーズ歴代最高額「SATTO Max」に新モデルが誕生 2026/12/21 | 공급 | 공식
 MK-20261223-01 | 2026-12-22 | https://magazine.makuake.com/articles/newhangpack | Makuake News 【もうすぐ開始】吊るす布団収納！大人気の圧縮袋「HANG PACK」 がさらにタフに、さらに速く進化！ 2026/12/22 | 공급 | 공식
 MK-20261223-02 | 2026-12-22 | https://mkhelp.makuake.com/hc/ja/articles/13792084223897 | Makuakeカスタマーサポートの対応について (도움말 문서 수정 2026-12-22T04:02:36Z) | 정책 | 관찰
+MK-20261224-01 | 2026-12-23 | https://magazine.makuake.com/articles/zip-dent | Makuake News 【もうすぐ開始】歯磨きが10秒！？ 究極時短の「マウスピース型電動歯ブラシ」が誕生 2026/12/23 | 공급 | 공식
