@@ -216,3 +216,4 @@ MK-20261223-02 | 2026-12-22 | https://mkhelp.makuake.com/hc/ja/articles/13792084
 MK-20261224-01 | 2026-12-23 | https://magazine.makuake.com/articles/zip-dent | Makuake News 【もうすぐ開始】歯磨きが10秒！？ 究極時短の「マウスピース型電動歯ブラシ」が誕生 2026/12/23 | 공급 | 공식
 MK-20261225-01 | 2026-12-24 | https://magazine.makuake.com/articles/sleep-optimizer_3 | Makuake News 【もうすぐ開始】大好評、テイジンの超省スペース寝具「3in1 BED」が、寝心地も快適性も収納性も進化！ 2026/12/24 | 공급 | 공식
 MK-20261225-02 | 2026-12-24 | https://magazine.makuake.com/articles/magnesto | Makuake News 【もうすぐ開始】磁力を全身に！“永久磁石”を練り込み、回復を追求した「メディカルリカバリーウェア」 2026/12/24 | 공급 | 공식
+MK-20261226-01 | 2026-12-25 | https://magazine.makuake.com/articles/soxai-ring-x | Makuake News 【もうすぐ開始】約8日間で1.5億円超え！世界最小の日本製スマートリング「SOXAI RING X」 2026/12/25 | 공급 | 공식

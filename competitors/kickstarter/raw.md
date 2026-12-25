@@ -260,3 +260,4 @@ KS-20261223-06 | 2026-12-21 | https://play.google.com/store/apps/details?id=com.
 KS-20261224-01 | 2026-12-22 | https://apps.apple.com/us/app/id596961532?see-all=reviews | [iOS ★3 v5.39.0] Buggy — It’s fun to find obvious bugs in this app, even after all these years and all your revenue. | 수요 | 외부
 KS-20261224-02 | 2026-12-22 | https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=5f42edae-7121-424f-8c6f-987b4b64e6d2 | [Android ★1 v3.44.1] not a responsible platform, make service for creators not for buyers. you pay and no response and no protection | 수요 | 외부
 KS-20261225-01 | 2026-12-23 | https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=7aaa0981-0eed-4923-9fe6-2994834ab32d | [Android ★5 v3.44.1] Easy | 수요 | 외부
+KS-20261226-01 | 2026-12-24 | https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=39c14561-cc62-4ce1-9193-169196c93889 | [Android ★5 v3.44.1] awesome | 수요 | 외부

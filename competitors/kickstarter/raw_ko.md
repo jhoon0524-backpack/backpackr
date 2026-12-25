@@ -261,3 +261,4 @@
 | KS-20261224-01 | 2026-12-22 | 수요 | 외부 | [iOS ★3 v5.39.0] 버그 많음 — 이렇게 오랜 세월이 지나고 그만큼 매출을 올렸는데도 이 앱에서 뻔한 버그를 찾는 게 재미있다. | [링크](https://apps.apple.com/us/app/id596961532?see-all=reviews) |
 | KS-20261224-02 | 2026-12-22 | 수요 | 외부 | [Android ★1 v3.44.1] 책임감 있는 플랫폼이 아니다. 구매자가 아니라 창작자를 위한 서비스를 만든다. 돈을 내도 답변도 없고 보호도 없다 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=5f42edae-7121-424f-8c6f-987b4b64e6d2) |
 | KS-20261225-01 | 2026-12-23 | 수요 | 외부 | [Android ★5 v3.44.1] 쉬움 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=7aaa0981-0eed-4923-9fe6-2994834ab32d) |
+| KS-20261226-01 | 2026-12-24 | 수요 | 외부 | [Android ★5 v3.44.1] 최고예요 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=39c14561-cc62-4ce1-9193-169196c93889) |
