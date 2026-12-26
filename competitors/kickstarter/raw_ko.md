@@ -262,3 +262,6 @@
 | KS-20261224-02 | 2026-12-22 | 수요 | 외부 | [Android ★1 v3.44.1] 책임감 있는 플랫폼이 아니다. 구매자가 아니라 창작자를 위한 서비스를 만든다. 돈을 내도 답변도 없고 보호도 없다 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=5f42edae-7121-424f-8c6f-987b4b64e6d2) |
 | KS-20261225-01 | 2026-12-23 | 수요 | 외부 | [Android ★5 v3.44.1] 쉬움 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=7aaa0981-0eed-4923-9fe6-2994834ab32d) |
 | KS-20261226-01 | 2026-12-24 | 수요 | 외부 | [Android ★5 v3.44.1] 최고예요 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=39c14561-cc62-4ce1-9193-169196c93889) |
+| KS-20261227-01 | 2026-12-24 | 수요 | 외부 | [iOS ★1 v5.39.0] 이런 — 내 후원에 문제가 있다고 마지막 순간에야 알려 줬다, 불완전하고 부정확하다 — 문제 해결 방법에 대한 안내가 불완전하고 부정확하다 | [링크](https://apps.apple.com/us/app/id596961532?see-all=reviews) |
+| KS-20261227-02 | 2026-12-25 | 수요 | 외부 | [Android ★5 v3.44.1] 고마워요 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=7cfb20a6-1eec-45d0-9059-b8da777e01d2) |
+| KS-20261227-03 | 2026-12-25 | 수요 | 외부 | [Android ★3 v3.44.1] 100개 넘는 프로젝트를 후원한 슈퍼후원자로서 앱과 웹사이트에 이런 기능이 꼭 추가되면 좋겠다. 1) 후원자가 이미 받은 캠페인을 숨길 수 있게 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=6b714378-ac90-4953-9bb9-a91dc8607a56) |

@@ -626,3 +626,4 @@ WZ-20261225-10 | 2026-12-24 | https://blog.wadiz.io/%ec%97%b0%eb%a7%90-%ed%99%88
 WZ-20261225-11 | 2026-12-25 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에 나타남: 3 Bag (2026-12-24 목록에 없음) | 수요 | 관찰
 WZ-20261225-12 | 2026-12-25 | https://www.wadiz.io/ | 메인 페이지 'Looking for something new?' 목록에서 사라짐: Humidifier (2026-12-24 목록 2번에 포함) | 수요 | 관찰
 WZ-20261225-13 | 2026-12-23 | https://apps.apple.com/kr/app/id1107828621?see-all=reviews | [iOS ★1 v26.52.0] 앱 — 여전히 버그 있어요 | 수요 | 외부
+WZ-20261227-01 | 2026-12-27 | https://play.google.com/store/apps/details?id=com.markmount.wadiz | 구글플레이 버전 표기 26.51.0 → 26.52.0 (업데이트 날짜 표기 2026. 12. 23. 그대로). 릴리즈노트 필드 없음 | 공급 | 관찰

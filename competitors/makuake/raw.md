@@ -217,3 +217,4 @@ MK-20261224-01 | 2026-12-23 | https://magazine.makuake.com/articles/zip-dent | M
 MK-20261225-01 | 2026-12-24 | https://magazine.makuake.com/articles/sleep-optimizer_3 | Makuake News 【もうすぐ開始】大好評、テイジンの超省スペース寝具「3in1 BED」が、寝心地も快適性も収納性も進化！ 2026/12/24 | 공급 | 공식
 MK-20261225-02 | 2026-12-24 | https://magazine.makuake.com/articles/magnesto | Makuake News 【もうすぐ開始】磁力を全身に！“永久磁石”を練り込み、回復を追求した「メディカルリカバリーウェア」 2026/12/24 | 공급 | 공식
 MK-20261226-01 | 2026-12-25 | https://magazine.makuake.com/articles/soxai-ring-x | Makuake News 【もうすぐ開始】約8日間で1.5億円超え！世界最小の日本製スマートリング「SOXAI RING X」 2026/12/25 | 공급 | 공식
+MK-20261227-01 | 2026-12-24 | https://apps.apple.com/jp/app/id1274816320 | [iOS ★5 v4.9.6] ずっと応援しています — マクアケ歴は長いです！日本製の商品を応援購入しています | 수요 | 외부
