@@ -265,3 +265,7 @@
 | KS-20261227-01 | 2026-12-24 | 수요 | 외부 | [iOS ★1 v5.39.0] 이런 — 내 후원에 문제가 있다고 마지막 순간에야 알려 줬다, 불완전하고 부정확하다 — 문제 해결 방법에 대한 안내가 불완전하고 부정확하다 | [링크](https://apps.apple.com/us/app/id596961532?see-all=reviews) |
 | KS-20261227-02 | 2026-12-25 | 수요 | 외부 | [Android ★5 v3.44.1] 고마워요 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=7cfb20a6-1eec-45d0-9059-b8da777e01d2) |
 | KS-20261227-03 | 2026-12-25 | 수요 | 외부 | [Android ★3 v3.44.1] 100개 넘는 프로젝트를 후원한 슈퍼후원자로서 앱과 웹사이트에 이런 기능이 꼭 추가되면 좋겠다. 1) 후원자가 이미 받은 캠페인을 숨길 수 있게 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=6b714378-ac90-4953-9bb9-a91dc8607a56) |
+| KS-20261229-01 | 2026-12-26 | 수요 | 외부 | [iOS ★1 v5.39.0] 사기 — 수많은 "회사"가 사람들을 속여 돈을 가져가도록 놔뒀고, 이용자가 사기를 당하지 않게 보호하는 장치가 아무것도 없다 | [링크](https://apps.apple.com/us/app/id596961532?see-all=reviews) |
+| KS-20261229-02 | 2026-12-27 | 수요 | 외부 | [Android ★5 v3.40.0] 정말 좋아요. 사람들이 자기 아이디어와 사업을 세상에 내놓도록 도와줍니다. | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=9990155e-1847-40d2-b3ba-71f274d0ac00) |
+| KS-20261229-03 | 2026-12-27 | 수요 | 외부 | [Android ★5 v3.42.0] 유용해요 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=f556206f-1301-4f7c-b525-3aba017b8e95) |
+| KS-20261229-04 | 2026-12-27 | 수요 | 외부 | [Android ★1 v3.44.1] 연락하기가 매우 어렵다. 킥스타터는 사기 캠페인에 대응하지 못했고 창작자가 많은 돈을 가지고 달아나게 놔뒀다 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=668af857-9641-4e07-8035-d923fd7dd9c9) |

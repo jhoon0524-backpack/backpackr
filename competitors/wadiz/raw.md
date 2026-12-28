@@ -628,3 +628,15 @@ WZ-20261225-12 | 2026-12-25 | https://www.wadiz.io/ | 메인 페이지 'Looking 
 WZ-20261225-13 | 2026-12-23 | https://apps.apple.com/kr/app/id1107828621?see-all=reviews | [iOS ★1 v26.52.0] 앱 — 여전히 버그 있어요 | 수요 | 외부
 WZ-20261227-01 | 2026-12-27 | https://play.google.com/store/apps/details?id=com.markmount.wadiz | 구글플레이 버전 표기 26.51.0 → 26.52.0 (업데이트 날짜 표기 2026. 12. 23. 그대로). 릴리즈노트 필드 없음 | 공급 | 관찰
 WZ-20261228-01 | 2026-12-26 | https://play.google.com/store/apps/details?id=com.markmount.wadiz&reviewId=616813f3-3f44-4cbd-9f35-64ab2f16fee4 | [Android ★5 v26.52.0] 후원하고 좋은 상품을 얻게 되어 좋아요 | 수요 | 외부
+WZ-20261229-01 | 2026-12-29 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에 나타남: Collar Cam (funding/432171, utm_campaign=261228_all__432171_global quickmenu) (2026-12-28 목록에 없음) | 공급 | 관찰
+WZ-20261229-02 | 2026-12-29 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에 나타남: Sleep Sound (funding/431345, utm_campaign=261228_all__431345_global quickmenu) (2026-12-28 목록에 없음) | 공급 | 관찰
+WZ-20261229-03 | 2026-12-29 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에 나타남: Octa Frame (funding/431435, utm_campaign=261228_all__431435_global quickmenu) (2026-12-28 목록에 없음) | 공급 | 관찰
+WZ-20261229-04 | 2026-12-29 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에서 사라짐: Wood Band (2026-12-28 목록에 포함) | 공급 | 관찰
+WZ-20261229-05 | 2026-12-29 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에서 사라짐: Keycap Bomb (2026-12-28 목록에 포함) | 공급 | 관찰
+WZ-20261229-06 | 2026-12-29 | https://www.wadiz.io/ | 메인 페이지 퀵메뉴 배너 목록에서 사라짐: Forged Shear (2026-12-28 목록에 포함) | 공급 | 관찰
+WZ-20261229-07 | 2026-12-29 | https://www.wadiz.io/ | 메인 배너 목록에 나타남: Your Daily Walk Path From a Dog's POV (funding/432171, utm_campaign=261228_all__432171_globalmainhome, MKB_1681) (2026-12-28 배너 목록에 없음) | 공급 | 관찰
+WZ-20261229-08 | 2026-12-29 | https://www.wadiz.io/ | 메인 배너 목록에 나타남: ENT Doctor Approved Kids White Noise Gear (funding/431345, utm_campaign=261228_all__431345_globalmainhome, MKB_1681) (2026-12-28 배너 목록에 없음) | 공급 | 관찰
+WZ-20261229-09 | 2026-12-29 | https://www.wadiz.io/ | 메인 배너 목록에 나타남: Elevate Your Routine With Perfect Balance (funding/431435, utm_campaign=261228_all__431435_globalmainhome, MKB_1681) (2026-12-28 배너 목록에 없음) | 공급 | 관찰
+WZ-20261229-10 | 2026-12-29 | https://www.wadiz.io/ | 메인 배너 목록에서 사라짐: Eastern Sacred Wood Rare Sandalwood Piece (2026-12-28 배너 목록에 포함) | 공급 | 관찰
+WZ-20261229-11 | 2026-12-29 | https://www.wadiz.io/ | 메인 배너 목록에서 사라짐: 3D Keycap Keychain Meet the Key-Grenade (2026-12-28 배너 목록에 포함) | 공급 | 관찰
+WZ-20261229-12 | 2026-12-29 | https://www.wadiz.io/ | 메인 배너 목록에서 사라짐: 6,000-Ton Forged Shears German Steel Knife Set (2026-12-28 배너 목록에 포함) | 공급 | 관찰

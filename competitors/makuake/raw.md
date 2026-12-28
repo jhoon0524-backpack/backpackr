@@ -218,3 +218,4 @@ MK-20261225-01 | 2026-12-24 | https://magazine.makuake.com/articles/sleep-optimi
 MK-20261225-02 | 2026-12-24 | https://magazine.makuake.com/articles/magnesto | Makuake News 【もうすぐ開始】磁力を全身に！“永久磁石”を練り込み、回復を追求した「メディカルリカバリーウェア」 2026/12/24 | 공급 | 공식
 MK-20261226-01 | 2026-12-25 | https://magazine.makuake.com/articles/soxai-ring-x | Makuake News 【もうすぐ開始】約8日間で1.5億円超え！世界最小の日本製スマートリング「SOXAI RING X」 2026/12/25 | 공급 | 공식
 MK-20261227-01 | 2026-12-24 | https://apps.apple.com/jp/app/id1274816320 | [iOS ★5 v4.9.6] ずっと応援しています — マクアケ歴は長いです！日本製の商品を応援購入しています | 수요 | 외부
+MK-20261229-01 | 2026-12-28 | https://magazine.makuake.com/articles/kura2 | Makuake News 【もうすぐ開始】真空保存で鮮度5ヶ月キープ。あの「真空の米びつ」に新モデルが誕生。四角い形で分割保存も！ 2026/12/28 | 공급 | 공식
