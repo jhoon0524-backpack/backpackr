@@ -144,3 +144,18 @@
 | GF-20261225-01 | 2026-12-25 | 수요 | 관찰 | 블로그 페이지 맨 위 알림 띠가 바뀜: "더 위쳐: 노 맨스 랜드. 한정판 시리 미니어처를 받으세요. 사전 주문" (링크에 ref=banner_project-advert_the-witcher-no-mans-land). 2026-12-24에는 '환영합니다, 스카운드럴즈!' | [링크](https://gamefound.com/en/blog) |
 | GF-20261226-01 | 2026-12-26 | 수요 | 관찰 | 블로그 페이지 맨 위 알림 띠가 바뀜: "환영합니다, 스카운드럴즈! 에버셰이드 세계 최고의 강도 작전을 벌일 시간! 지금 후원" (링크에 ref=banner_project-advert_scoundrels). 2026-12-25에는 '더 위쳐: 노 맨스 랜드' | [링크](https://gamefound.com/en/blog) |
 | GF-20261227-01 | 2026-12-27 | 수요 | 관찰 | 블로그 페이지 맨 위 알림 띠 표시: "SCHROTT(슈로트) – 녹과 폐허의 보드게임. 짓고, 찾고, 업그레이드하고, 싸우고, 완성하라. 지금 팔로우" (링크에 ref=banner_project-advert_schrott-the-boardgame). 이전 기록 없음 | [링크](https://gamefound.com/en/blog) |
+| GF-20261230-01 | 2026-12-29 | 공급 | 공식 | 새 옵션 유형 '후원자 직접 입력 텍스트'를 도입했다. 후원자가 목록에서 고르는 대신 원하는 문구를 직접 입력할 수 있다. | [링크](https://gamefound.com/en/blog/post/digital-codes-delivery) |
+| GF-20261230-02 | 2026-12-29 | 공급 | 공식 | 디지털 전달 기능에 새 선택지인 '디지털 코드'를 추가한다! | [링크](https://gamefound.com/en/blog/post/digital-codes-delivery) |
+| GF-20261230-03 | 2026-12-29 | 공급 | 공식 | 주문에 디지털 상품만 있는 후원자에게는 무료 배송 방식이 자동으로 만들어진다. | [링크](https://gamefound.com/en/blog/post/digital-codes-delivery) |
+| GF-20261230-04 | 2026-12-29 | 공급 | 공식 | 캠페인을 시작할 때 코드가 준비되어 있지 않아도 된다. 코드가 생겼을 때 올리면 된다. | [링크](https://gamefound.com/en/blog/post/digital-codes-delivery) |
+| GF-20261230-05 | 2026-12-29 | 공급 | 공식 | 디지털 전달과 관련된 모든 것이 한곳에 모이도록 화면 대부분을 조정했다. | [링크](https://gamefound.com/en/blog/post/digital-codes-delivery) |
+| GF-20261230-06 | 2026-12-29 | 공급 | 공식 | 후원이 전달 조건을 채우는 즉시 디지털 상품을 자동으로 전달할 수 있다(코드가 남아 있는 경우). | [링크](https://gamefound.com/en/blog/post/digital-codes-delivery) |
+| GF-20261230-07 | 2026-12-29 | 공급 | 공식 | 특정 날짜에 일괄 전달을 예약하고, 그 시점부터 자동 전달로 전환할 수 있다. | [링크](https://gamefound.com/en/blog/post/digital-codes-delivery) |
+| GF-20261230-08 | 2026-12-29 | 정책 | 공식 | 후원금이 전액 결제되면 전달 대상이 된다. 크라우드펀딩 캠페인은 캠페인이 성공적으로 끝난 뒤에 대상이 된다. | [링크](https://gamefound.com/en/blog/post/digital-codes-delivery) |
+| GF-20261230-09 | 2026-12-29 | 정책 | 공식 | 전달을 시작할 때 코드가 부족하면 가장 오래된 주문부터 코드를 전달한다. | [링크](https://gamefound.com/en/blog/post/digital-codes-delivery) |
+| GF-20261230-10 | 2026-12-29 | 공급 | 공식 | 중복된 코드가 있으면 자동으로 알려 주고 코드 묶음에서 제외한다. | [링크](https://gamefound.com/en/blog/post/digital-codes-delivery) |
+| GF-20261230-11 | 2026-12-29 | 공급 | 공식 | 파일과 마찬가지로 상품 옵션마다 다른 코드 묶음을 제공할 수 있다. | [링크](https://gamefound.com/en/blog/post/digital-codes-delivery) |
+| GF-20261230-12 | 2026-12-29 | 수요 | 공식 | 후원자는 '내 후원' 화면의 '디지털 상품' 구역에서 파일 바로 옆에 있는 코드를 확인할 수 있다. | [링크](https://gamefound.com/en/blog/post/digital-codes-delivery) |
+| GF-20261230-13 | 2026-12-29 | 수요 | 공식 | 후원자가 '코드 보기'를 누를 때까지 각 코드는 가려져 있다. | [링크](https://gamefound.com/en/blog/post/digital-codes-delivery) |
+| GF-20261230-14 | 2026-12-29 | 정책 | 공식 | 한 번 공개된 코드는 코드 묶음으로 되돌릴 수 없으며, 후원자는 그 상품을 주문에서 빼거나 수량을 줄일 수 없다. | [링크](https://gamefound.com/en/blog/post/digital-codes-delivery) |
+| GF-20261230-15 | 2026-12-29 | 정책 | 공식 | 공개되지 않은 코드는 상품이 빠지거나 주문이 취소되면 코드 묶음으로 돌아간다. | [링크](https://gamefound.com/en/blog/post/digital-codes-delivery) |

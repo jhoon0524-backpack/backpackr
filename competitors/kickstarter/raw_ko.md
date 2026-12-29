@@ -269,3 +269,4 @@
 | KS-20261229-02 | 2026-12-27 | 수요 | 외부 | [Android ★5 v3.40.0] 정말 좋아요. 사람들이 자기 아이디어와 사업을 세상에 내놓도록 도와줍니다. | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=9990155e-1847-40d2-b3ba-71f274d0ac00) |
 | KS-20261229-03 | 2026-12-27 | 수요 | 외부 | [Android ★5 v3.42.0] 유용해요 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=f556206f-1301-4f7c-b525-3aba017b8e95) |
 | KS-20261229-04 | 2026-12-27 | 수요 | 외부 | [Android ★1 v3.44.1] 연락하기가 매우 어렵다. 킥스타터는 사기 캠페인에 대응하지 못했고 창작자가 많은 돈을 가지고 달아나게 놔뒀다 | [링크](https://play.google.com/store/apps/details?id=com.kickstarter.kickstarter&reviewId=668af857-9641-4e07-8035-d923fd7dd9c9) |
+| KS-20261230-01 | 2026-12-27 | 수요 | 외부 | [iOS ★2 v5.39.0] 앱은 잘 작동함 — 진행 중인 프로젝트, 받은 프로젝트, 펀딩되지 않은 프로젝트를 구분할 방법이 없다. 몇 년째 요청해 왔다 | [링크](https://apps.apple.com/us/app/id596961532?see-all=reviews) |
